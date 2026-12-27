@@ -1,0 +1,4 @@
+threshold,test_flagged_count,test_flagged_pct,test_non_purchasers_flagged,test_active_buyers_flagged,test_precision,test_recall,test_f1,test_roc_auc,test_pr_auc
+0.4,260,65.0,254,6,0.7038,0.9385,0.8044,0.826,0.7514
+0.5,257,64.25,253,4,0.7004,0.9231,0.7965,0.826,0.7514
+0.7,171,42.75,171,0,0.7427,0.6513,0.694,0.826,0.7514

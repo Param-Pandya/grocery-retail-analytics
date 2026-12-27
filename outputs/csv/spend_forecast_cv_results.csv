@@ -1,0 +1,9 @@
+model,cv_mae_mean,cv_rmse_mean,cv_rmse_std,cv_r2_mean
+"RidgeCV (Direct, L2-Tuned)",16.8,40.12,3.41,0.0298
+"Tweedie GLM (p=1.5, Compound Poisson-Gamma)",16.13,40.15,3.5,0.029
+Ridge (log1p + Smearing),15.74,40.49,3.37,0.012
+Baseline (Dummy Mean),17.47,40.75,3.36,-0.0011
+Random Forest (log1p + Smearing),12.51,40.99,3.44,-0.0126
+Two-Stage Hurdle (LR + Ridge Smear),16.53,41.02,3.19,-0.0155
+Gradient Boosting (log1p + Smearing),13.0,41.27,3.33,-0.027
+"Ridge (log1p, raw expm1)",9.99,41.65,3.46,-0.0457

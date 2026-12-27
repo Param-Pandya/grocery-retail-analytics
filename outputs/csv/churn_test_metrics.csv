@@ -1,0 +1,5 @@
+model,test_roc_auc,roc_auc_ci_95_low,roc_auc_ci_95_high,test_pr_auc,test_f1,test_precision,test_recall,test_accuracy
+Logistic Regression,0.826,0.7841,0.8662,0.7514,0.7965,0.7004,0.9231,0.77
+Random Forest,0.8208,0.7783,0.8611,0.7499,0.8027,0.707,0.9282,0.7775
+Gradient Boosting,0.8144,0.7752,0.8559,0.7563,0.7937,0.7052,0.9077,0.77
+Baseline (Dummy Most Frequent),0.5,0.5,0.5,0.4875,0.0,0.0,0.0,0.5125

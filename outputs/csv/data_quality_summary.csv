@@ -1,0 +1,23 @@
+table,check,rows_before,rows_after,rows_removed_or_changed,notes
+customers,drop_exact_duplicates,2000,2000,0,Removed exact duplicate customer rows
+customers,drop_missing_keys_or_dates,2000,2000,0,Dropped rows with null customer_id or unparseable signup_date
+customers,drop_duplicate_customer_id,2000,2000,0,Ensured unique customer_id primary key
+customers,impute_missing_gender,0,0,0,No missing values
+customers,impute_missing_city,0,0,0,No missing values
+customers,impute_missing_membership_tier,0,0,0,No missing values
+customers,sanity_clean_age,2000,2000,0,"Coerced age to int64; kept [18, 100]"
+products,drop_exact_duplicates,600,600,0,Removed exact duplicate product rows
+products,drop_missing_required_cols,600,600,0,"Dropped products missing id, category, or name"
+products,drop_duplicate_product_id,600,600,0,Ensured unique product_id primary key
+products,sanity_clean_unit_cost,600,600,0,Coerced unit_cost to float64; kept >= 0.0
+churn_label,drop_exact_duplicates,2000,2000,0,Removed exact duplicate churn label rows
+churn_label,validate_keys_and_binary_target,2000,2000,0,"Coerced churned to int64 in {0, 1} with unique customer_id"
+churn_label,referential_integrity_customers,2000,2000,0,Kept churn labels matching valid customer_id values
+transactions,drop_exact_duplicates,5000,5000,0,Removed exact duplicate transaction line items
+transactions,drop_missing_keys_or_timestamps,5000,5000,0,Dropped rows with null keys or unparseable timestamps
+transactions,drop_duplicate_invoice_product,5000,5000,0,"Removed duplicate (invoice_id, product_id) line items"
+transactions,sanity_clean_quantity,5000,5000,0,Coerced quantity to int64; kept > 0.0
+transactions,sanity_clean_unit_price,5000,5000,0,Coerced unit_price to float64; kept > 0.0
+transactions,referential_integrity_customers,5000,5000,0,Dropped transactions referencing unknown customer_id
+transactions,referential_integrity_products,5000,5000,0,Dropped transactions referencing unknown product_id
+transactions,flag_pre_signup_timestamps,140,140,0,Provisionally retained (hypothesis: guest checkout / delayed signup or synthetic timestamps — not confirmed); see pre_signup_sensitivity_summary.csv

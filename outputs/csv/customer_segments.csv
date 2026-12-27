@@ -1,0 +1,2001 @@
+customer_id,cluster_id,segment_label,is_non_purchaser,avg_order_value,avg_basket_size,n_distinct_products,n_distinct_categories,dominant_category,membership_tier
+C0001,3,Mid-Value Multi-Category,0,101.27,9.0,8,5,Snacks,Gold
+C0002,2,Budget Beverages Specialists,0,22.51,5.0,3,3,Bakery,Silver
+C0003,3,Mid-Value Multi-Category,0,63.1,6.0,2,2,Snacks,Gold
+C0004,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0005,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0006,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0007,2,Budget Beverages Specialists,0,33.72,3.5,4,3,Beverages,Gold
+C0008,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0009,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0010,0,High-Value Explorers,0,108.35,5.0,3,2,Meat,Silver
+C0011,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0012,2,Budget Beverages Specialists,0,78.45,6.0,4,2,Dairy,Platinum
+C0013,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0014,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0015,5,Premium PersonalCare Shoppers,0,149.95,13.25,20,8,PersonalCare,Silver
+C0016,3,Mid-Value Multi-Category,0,6.57,1.0,1,1,Snacks,Bronze
+C0017,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0018,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0019,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0020,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0021,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0022,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0023,2,Budget Beverages Specialists,0,92.68,10.0,3,2,Beverages,Platinum
+C0024,5,Premium PersonalCare Shoppers,0,107.83,4.5,4,2,PersonalCare,Gold
+C0025,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0026,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0027,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0028,5,Premium PersonalCare Shoppers,0,87.85,7.0,11,6,PersonalCare,Bronze
+C0029,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0030,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0031,0,High-Value Explorers,0,152.12,9.0,5,3,Meat,Gold
+C0032,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0033,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0034,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0035,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0036,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0037,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0038,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0039,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0040,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0041,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0042,3,Mid-Value Multi-Category,0,111.94,9.0,3,3,Frozen,Gold
+C0043,5,Premium PersonalCare Shoppers,0,148.07,8.5,8,3,Household,Gold
+C0044,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0045,5,Premium PersonalCare Shoppers,0,128.57,9.5,7,5,Household,Gold
+C0046,2,Budget Beverages Specialists,0,61.36,6.0,4,2,Beverages,Gold
+C0047,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0048,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0049,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0050,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0051,5,Premium PersonalCare Shoppers,0,24.94,7.0,3,2,PersonalCare,Bronze
+C0052,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0053,3,Mid-Value Multi-Category,0,93.93,6.0,3,2,Beverages,Gold
+C0054,0,High-Value Explorers,0,106.28,12.0,7,4,Meat,Silver
+C0055,3,Mid-Value Multi-Category,0,162.0,10.5,8,5,Household,Gold
+C0056,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0057,4,Budget Pantry Specialists,0,54.74,5.0,3,3,Pantry,Silver
+C0058,3,Mid-Value Multi-Category,0,62.73,4.0,2,2,Frozen,Silver
+C0059,0,High-Value Explorers,0,108.9,11.5,17,8,Meat,Bronze
+C0060,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0061,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0062,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0063,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0064,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0065,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0066,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0067,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0068,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0069,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0070,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0071,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0072,3,Mid-Value Multi-Category,0,66.54,7.0,3,3,Frozen,Silver
+C0073,2,Budget Beverages Specialists,0,42.52,5.0,5,4,Dairy,Gold
+C0074,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0075,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0076,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0077,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0078,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0079,0,High-Value Explorers,0,93.4,9.25,18,10,PersonalCare,Silver
+C0080,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0081,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0082,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0083,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0084,3,Mid-Value Multi-Category,0,88.0,12.5,8,6,Frozen,Bronze
+C0085,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0086,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0087,2,Budget Beverages Specialists,0,107.35,12.0,5,4,Beverages,Gold
+C0088,3,Mid-Value Multi-Category,0,47.92,6.0,3,3,Frozen,Silver
+C0089,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0090,3,Mid-Value Multi-Category,0,30.86,5.0,4,3,Frozen,Silver
+C0091,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0092,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0093,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0094,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0095,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0096,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0097,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0098,5,Premium PersonalCare Shoppers,0,41.62,5.67,10,6,PersonalCare,Bronze
+C0099,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0100,4,Budget Pantry Specialists,0,58.18,4.5,4,4,Beverages,Platinum
+C0101,5,Premium PersonalCare Shoppers,0,397.35,13.0,6,5,PersonalCare,Platinum
+C0102,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0103,2,Budget Beverages Specialists,0,42.76,7.0,3,2,Dairy,Bronze
+C0104,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0105,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0106,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0107,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0108,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0109,5,Premium PersonalCare Shoppers,0,61.15,6.5,7,5,PersonalCare,Bronze
+C0110,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0111,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0112,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0113,4,Budget Pantry Specialists,0,50.38,7.33,9,5,Pantry,Bronze
+C0114,0,High-Value Explorers,0,144.45,7.5,6,6,Meat,Silver
+C0115,4,Budget Pantry Specialists,0,21.41,3.0,3,3,Bakery,Bronze
+C0116,0,High-Value Explorers,0,91.41,8.0,11,6,Pantry,Gold
+C0117,5,Premium PersonalCare Shoppers,0,240.84,12.0,4,2,Household,Gold
+C0118,5,Premium PersonalCare Shoppers,0,141.71,9.0,7,5,PersonalCare,Gold
+C0119,0,High-Value Explorers,0,97.52,5.5,5,5,Household,Silver
+C0120,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0121,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0122,5,Premium PersonalCare Shoppers,0,85.29,5.0,2,2,PersonalCare,Silver
+C0123,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0124,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0125,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0126,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0127,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0128,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0129,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0130,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0131,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0132,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0133,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0134,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0135,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0136,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0137,0,High-Value Explorers,0,90.11,5.0,2,2,Meat,Platinum
+C0138,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0139,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0140,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0141,0,High-Value Explorers,0,47.22,3.0,2,1,Meat,Silver
+C0142,5,Premium PersonalCare Shoppers,0,90.6,6.5,5,4,PersonalCare,Silver
+C0143,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0144,0,High-Value Explorers,0,115.83,8.67,11,5,Household,Silver
+C0145,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0146,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0147,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0148,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0149,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0150,5,Premium PersonalCare Shoppers,0,129.3,14.5,10,5,Household,Bronze
+C0151,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0152,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0153,0,High-Value Explorers,0,124.62,13.25,17,8,Meat,Bronze
+C0154,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0155,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0156,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0157,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0158,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0159,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0160,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0161,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0162,0,High-Value Explorers,0,161.65,7.8,17,9,Meat,Platinum
+C0163,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0164,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0165,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0166,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0167,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0168,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0169,5,Premium PersonalCare Shoppers,0,104.0,11.8,25,8,Household,Bronze
+C0170,3,Mid-Value Multi-Category,0,141.41,11.0,3,3,Snacks,Platinum
+C0171,3,Mid-Value Multi-Category,0,66.62,10.5,7,3,Frozen,Bronze
+C0172,5,Premium PersonalCare Shoppers,0,106.56,7.5,5,3,Household,Silver
+C0173,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0174,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0175,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0176,3,Mid-Value Multi-Category,0,25.58,2.0,1,1,Frozen,Bronze
+C0177,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0178,5,Premium PersonalCare Shoppers,0,459.62,15.0,6,2,Household,Platinum
+C0179,3,Mid-Value Multi-Category,0,106.84,11.0,3,3,Frozen,Gold
+C0180,5,Premium PersonalCare Shoppers,0,116.62,8.33,8,4,Beverages,Gold
+C0181,2,Budget Beverages Specialists,0,85.57,9.0,4,3,Dairy,Gold
+C0182,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0183,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0184,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0185,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0186,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0187,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0188,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0189,2,Budget Beverages Specialists,0,81.43,9.0,4,2,Beverages,Gold
+C0190,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0191,0,High-Value Explorers,0,213.09,9.0,3,2,Meat,Platinum
+C0192,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0193,2,Budget Beverages Specialists,0,11.28,2.0,1,1,Bakery,Bronze
+C0194,2,Budget Beverages Specialists,0,39.16,8.0,2,2,Dairy,Gold
+C0195,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0196,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0197,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0198,0,High-Value Explorers,0,106.62,9.67,12,5,Meat,Gold
+C0199,3,Mid-Value Multi-Category,0,9.05,5.0,1,1,Snacks,Bronze
+C0200,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0201,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0202,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0203,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0204,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0205,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0206,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0207,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0208,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0209,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0210,3,Mid-Value Multi-Category,0,65.02,10.0,3,2,Beverages,Silver
+C0211,0,High-Value Explorers,0,159.06,9.33,10,5,PersonalCare,Silver
+C0212,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0213,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0214,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0215,3,Mid-Value Multi-Category,0,128.84,14.0,5,2,Frozen,Gold
+C0216,0,High-Value Explorers,0,296.86,15.0,6,5,Meat,Gold
+C0217,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0218,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0219,5,Premium PersonalCare Shoppers,0,221.55,11.25,18,5,Household,Platinum
+C0220,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0221,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0222,5,Premium PersonalCare Shoppers,0,122.52,8.0,3,2,Household,Silver
+C0223,0,High-Value Explorers,0,79.91,8.67,8,5,Beverages,Silver
+C0224,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0225,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0226,2,Budget Beverages Specialists,0,141.97,9.0,3,2,Dairy,Platinum
+C0227,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0228,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0229,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0230,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0231,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0232,3,Mid-Value Multi-Category,0,52.84,8.5,9,6,Frozen,Silver
+C0233,0,High-Value Explorers,0,294.98,7.0,2,2,Meat,Platinum
+C0234,5,Premium PersonalCare Shoppers,0,220.4,10.0,4,2,Household,Silver
+C0235,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0236,5,Premium PersonalCare Shoppers,0,101.5,7.25,11,6,PersonalCare,Gold
+C0237,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0238,3,Mid-Value Multi-Category,0,66.84,9.0,7,5,Snacks,Gold
+C0239,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0240,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0241,2,Budget Beverages Specialists,0,97.78,11.5,10,4,Beverages,Gold
+C0242,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0243,2,Budget Beverages Specialists,0,27.02,6.0,8,5,Bakery,Bronze
+C0244,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0245,2,Budget Beverages Specialists,0,10.43,3.0,2,1,Bakery,Silver
+C0246,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0247,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0248,5,Premium PersonalCare Shoppers,0,135.61,9.0,3,1,PersonalCare,Silver
+C0249,5,Premium PersonalCare Shoppers,0,98.96,13.25,20,6,PersonalCare,Bronze
+C0250,0,High-Value Explorers,0,134.94,10.75,15,7,Meat,Silver
+C0251,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0252,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0253,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0254,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0255,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0256,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0257,4,Budget Pantry Specialists,0,18.44,1.0,1,1,Pantry,Gold
+C0258,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0259,2,Budget Beverages Specialists,0,17.76,9.0,2,2,Bakery,Bronze
+C0260,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0261,2,Budget Beverages Specialists,0,54.83,9.0,4,3,Beverages,Bronze
+C0262,2,Budget Beverages Specialists,0,41.68,7.0,3,2,Dairy,Gold
+C0263,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0264,3,Mid-Value Multi-Category,0,64.26,10.5,8,4,Frozen,Bronze
+C0265,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0266,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0267,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0268,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0269,3,Mid-Value Multi-Category,0,83.5,7.0,3,2,Frozen,Bronze
+C0270,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0271,0,High-Value Explorers,0,84.14,6.25,12,7,Meat,Bronze
+C0272,2,Budget Beverages Specialists,0,4.19,3.0,2,2,Bakery,Bronze
+C0273,3,Mid-Value Multi-Category,0,48.94,9.0,4,3,Snacks,Bronze
+C0274,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0275,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0276,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0277,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0278,4,Budget Pantry Specialists,0,95.54,7.0,2,1,Pantry,Silver
+C0279,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0280,0,High-Value Explorers,0,61.48,3.0,5,5,Meat,Gold
+C0281,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0282,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0283,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0284,5,Premium PersonalCare Shoppers,0,33.93,4.0,2,2,Household,Bronze
+C0285,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0286,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0287,4,Budget Pantry Specialists,0,59.48,14.0,4,3,Pantry,Bronze
+C0288,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0289,3,Mid-Value Multi-Category,0,93.96,8.0,3,3,Frozen,Silver
+C0290,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0291,5,Premium PersonalCare Shoppers,0,169.09,8.0,5,2,Household,Gold
+C0292,2,Budget Beverages Specialists,0,30.5,8.0,6,5,Bakery,Bronze
+C0293,5,Premium PersonalCare Shoppers,0,356.79,12.0,4,2,PersonalCare,Platinum
+C0294,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0295,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0296,5,Premium PersonalCare Shoppers,0,174.56,9.25,12,9,PersonalCare,Platinum
+C0297,2,Budget Beverages Specialists,0,90.68,14.0,6,4,Bakery,Platinum
+C0298,3,Mid-Value Multi-Category,0,99.0,13.0,4,2,Beverages,Gold
+C0299,2,Budget Beverages Specialists,0,149.9,16.0,5,3,Dairy,Gold
+C0300,0,High-Value Explorers,0,257.54,17.0,6,5,Meat,Silver
+C0301,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0302,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0303,0,High-Value Explorers,0,66.58,6.0,5,4,Meat,Silver
+C0304,3,Mid-Value Multi-Category,0,15.24,2.0,1,1,Frozen,Silver
+C0305,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0306,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0307,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0308,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0309,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0310,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0311,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0312,0,High-Value Explorers,0,67.35,9.0,16,7,Pantry,Silver
+C0313,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0314,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0315,5,Premium PersonalCare Shoppers,0,216.47,14.5,9,3,PersonalCare,Bronze
+C0316,0,High-Value Explorers,0,80.43,8.67,10,6,Meat,Bronze
+C0317,2,Budget Beverages Specialists,0,30.58,10.0,4,2,Dairy,Bronze
+C0318,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0319,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0320,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0321,4,Budget Pantry Specialists,0,65.57,8.0,4,2,Produce,Platinum
+C0322,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0323,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0324,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0325,5,Premium PersonalCare Shoppers,0,140.47,12.0,8,5,Beverages,Gold
+C0326,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0327,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0328,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0329,0,High-Value Explorers,0,104.78,10.14,30,8,PersonalCare,Silver
+C0330,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0331,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0332,2,Budget Beverages Specialists,0,63.82,8.0,3,3,Dairy,Bronze
+C0333,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0334,5,Premium PersonalCare Shoppers,0,101.01,7.5,6,4,PersonalCare,Gold
+C0335,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0336,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0337,3,Mid-Value Multi-Category,0,35.38,11.0,3,2,Beverages,Bronze
+C0338,0,High-Value Explorers,0,123.52,11.5,9,7,Household,Gold
+C0339,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0340,5,Premium PersonalCare Shoppers,0,52.12,3.0,3,2,PersonalCare,Platinum
+C0341,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0342,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0343,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0344,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0345,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0346,5,Premium PersonalCare Shoppers,0,144.12,9.0,7,5,Household,Gold
+C0347,5,Premium PersonalCare Shoppers,0,22.21,2.0,2,2,PersonalCare,Platinum
+C0348,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0349,3,Mid-Value Multi-Category,0,86.01,7.5,7,3,Frozen,Silver
+C0350,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0351,3,Mid-Value Multi-Category,0,123.96,10.0,4,3,Frozen,Silver
+C0352,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0353,0,High-Value Explorers,0,41.24,4.0,4,4,Meat,Silver
+C0354,4,Budget Pantry Specialists,0,71.48,7.5,6,4,Pantry,Silver
+C0355,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0356,5,Premium PersonalCare Shoppers,0,59.84,8.75,13,7,Snacks,Silver
+C0357,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0358,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0359,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0360,5,Premium PersonalCare Shoppers,0,99.28,5.5,6,4,PersonalCare,Silver
+C0361,2,Budget Beverages Specialists,0,88.94,8.0,4,2,Beverages,Platinum
+C0362,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0363,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0364,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0365,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0366,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0367,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0368,0,High-Value Explorers,0,91.48,10.5,15,6,Meat,Silver
+C0369,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0370,5,Premium PersonalCare Shoppers,0,168.08,7.67,7,5,PersonalCare,Gold
+C0371,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0372,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0373,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0374,5,Premium PersonalCare Shoppers,0,92.08,7.5,6,4,Household,Bronze
+C0375,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0376,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0377,3,Mid-Value Multi-Category,0,177.5,13.0,6,3,Snacks,Platinum
+C0378,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0379,5,Premium PersonalCare Shoppers,0,37.97,4.0,3,1,Household,Bronze
+C0380,2,Budget Beverages Specialists,0,97.87,14.0,6,4,Pantry,Gold
+C0381,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0382,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0383,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0384,0,High-Value Explorers,0,125.73,16.0,4,3,Produce,Silver
+C0385,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0386,2,Budget Beverages Specialists,0,34.31,3.0,2,1,Beverages,Platinum
+C0387,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0388,3,Mid-Value Multi-Category,0,136.67,14.0,6,4,Frozen,Platinum
+C0389,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0390,5,Premium PersonalCare Shoppers,0,351.2,13.0,6,3,PersonalCare,Gold
+C0391,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0392,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0393,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0394,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0395,2,Budget Beverages Specialists,0,54.66,7.0,4,4,Dairy,Bronze
+C0396,2,Budget Beverages Specialists,0,35.25,3.5,3,3,Beverages,Silver
+C0397,4,Budget Pantry Specialists,0,41.46,8.0,3,2,Pantry,Gold
+C0398,0,High-Value Explorers,0,33.77,3.75,9,6,Pantry,Bronze
+C0399,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0400,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0401,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0402,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0403,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0404,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0405,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0406,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0407,3,Mid-Value Multi-Category,0,43.04,4.0,2,2,Frozen,Bronze
+C0408,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0409,0,High-Value Explorers,0,66.37,5.33,8,6,PersonalCare,Bronze
+C0410,5,Premium PersonalCare Shoppers,0,166.14,9.0,3,3,PersonalCare,Platinum
+C0411,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0412,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0413,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0414,2,Budget Beverages Specialists,0,110.25,9.67,11,5,PersonalCare,Gold
+C0415,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0416,2,Budget Beverages Specialists,0,101.33,19.0,6,4,Beverages,Bronze
+C0417,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0418,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0419,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0420,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0421,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0422,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0423,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0424,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0425,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0426,5,Premium PersonalCare Shoppers,0,277.66,15.33,16,8,Household,Gold
+C0427,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0428,3,Mid-Value Multi-Category,0,31.16,4.0,3,2,Beverages,Gold
+C0429,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0430,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0431,5,Premium PersonalCare Shoppers,0,155.56,8.5,9,6,Household,Platinum
+C0432,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0433,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0434,0,High-Value Explorers,0,69.86,7.0,6,3,Meat,Gold
+C0435,0,High-Value Explorers,0,121.86,10.33,13,6,Meat,Bronze
+C0436,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0437,3,Mid-Value Multi-Category,0,88.34,11.0,4,3,Frozen,Bronze
+C0438,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0439,2,Budget Beverages Specialists,0,116.04,15.0,4,4,Dairy,Gold
+C0440,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0441,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0442,2,Budget Beverages Specialists,0,59.24,10.67,11,4,Bakery,Bronze
+C0443,0,High-Value Explorers,0,76.57,5.5,5,5,Meat,Gold
+C0444,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0445,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0446,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0447,2,Budget Beverages Specialists,0,77.73,7.0,3,3,Beverages,Platinum
+C0448,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0449,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0450,0,High-Value Explorers,0,233.61,15.0,8,3,Meat,Silver
+C0451,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0452,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0453,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0454,5,Premium PersonalCare Shoppers,0,50.47,7.67,10,5,Household,Bronze
+C0455,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0456,2,Budget Beverages Specialists,0,32.78,5.0,2,1,Beverages,Bronze
+C0457,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0458,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0459,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0460,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0461,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0462,2,Budget Beverages Specialists,0,41.23,10.0,4,3,Beverages,Bronze
+C0463,0,High-Value Explorers,0,167.08,8.0,9,6,Meat,Platinum
+C0464,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0465,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0466,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0467,0,High-Value Explorers,0,43.21,5.67,8,6,Beverages,Silver
+C0468,3,Mid-Value Multi-Category,0,204.86,15.0,5,2,Frozen,Platinum
+C0469,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0470,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0471,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0472,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0473,0,High-Value Explorers,0,99.7,10.25,19,7,Meat,Bronze
+C0474,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0475,3,Mid-Value Multi-Category,0,61.77,17.0,5,3,Snacks,Bronze
+C0476,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0477,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0478,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0479,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0480,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0481,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0482,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0483,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0484,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0485,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0486,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0487,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0488,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0489,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0490,5,Premium PersonalCare Shoppers,0,41.74,8.0,2,2,PersonalCare,Silver
+C0491,4,Budget Pantry Specialists,0,113.11,17.0,5,3,Pantry,Gold
+C0492,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0493,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0494,5,Premium PersonalCare Shoppers,0,81.96,8.0,3,2,PersonalCare,Bronze
+C0495,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0496,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0497,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0498,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0499,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0500,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0501,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0502,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0503,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0504,3,Mid-Value Multi-Category,0,126.54,12.0,5,4,Frozen,Silver
+C0505,4,Budget Pantry Specialists,0,28.17,6.0,4,3,Pantry,Silver
+C0506,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0507,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0508,5,Premium PersonalCare Shoppers,0,220.55,7.0,4,2,PersonalCare,Gold
+C0509,2,Budget Beverages Specialists,0,52.31,7.0,7,5,Beverages,Silver
+C0510,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0511,3,Mid-Value Multi-Category,0,58.28,8.25,14,7,Frozen,Bronze
+C0512,3,Mid-Value Multi-Category,0,336.05,21.0,6,3,Frozen,Gold
+C0513,5,Premium PersonalCare Shoppers,0,74.43,7.8,15,9,Household,Bronze
+C0514,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0515,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0516,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0517,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0518,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0519,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0520,0,High-Value Explorers,0,101.11,8.0,7,5,Meat,Gold
+C0521,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0522,0,High-Value Explorers,0,41.5,7.0,3,3,Meat,Bronze
+C0523,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0524,2,Budget Beverages Specialists,0,87.44,10.0,5,2,Dairy,Silver
+C0525,0,High-Value Explorers,0,117.25,9.0,3,3,Meat,Bronze
+C0526,0,High-Value Explorers,0,192.9,6.0,2,2,Meat,Bronze
+C0527,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0528,2,Budget Beverages Specialists,0,177.62,10.5,8,3,Beverages,Platinum
+C0529,5,Premium PersonalCare Shoppers,0,160.64,13.0,10,6,PersonalCare,Gold
+C0530,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0531,0,High-Value Explorers,0,101.4,10.33,13,7,Meat,Silver
+C0532,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0533,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0534,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0535,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0536,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0537,4,Budget Pantry Specialists,0,50.3,9.0,3,2,Pantry,Silver
+C0538,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0539,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0540,0,High-Value Explorers,0,123.76,7.25,13,8,PersonalCare,Gold
+C0541,3,Mid-Value Multi-Category,0,98.35,9.33,11,4,Snacks,Platinum
+C0542,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0543,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0544,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0545,2,Budget Beverages Specialists,0,42.7,6.5,6,4,Beverages,Bronze
+C0546,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0547,3,Mid-Value Multi-Category,0,40.52,5.5,5,3,Frozen,Bronze
+C0548,3,Mid-Value Multi-Category,0,49.82,6.0,3,3,Frozen,Bronze
+C0549,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0550,0,High-Value Explorers,0,90.88,8.75,14,9,Frozen,Silver
+C0551,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0552,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0553,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0554,5,Premium PersonalCare Shoppers,0,231.66,7.6,17,6,Household,Platinum
+C0555,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0556,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0557,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0558,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0559,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0560,3,Mid-Value Multi-Category,0,109.72,12.0,6,4,Frozen,Silver
+C0561,0,High-Value Explorers,0,50.26,4.67,6,5,Meat,Bronze
+C0562,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0563,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0564,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0565,2,Budget Beverages Specialists,0,74.32,14.0,6,5,Bakery,Silver
+C0566,0,High-Value Explorers,0,36.74,6.0,3,3,Pantry,Silver
+C0567,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0568,2,Budget Beverages Specialists,0,44.53,9.0,4,3,Beverages,Bronze
+C0569,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0570,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0571,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0572,2,Budget Beverages Specialists,0,20.38,2.0,3,3,Dairy,Gold
+C0573,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0574,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0575,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0576,5,Premium PersonalCare Shoppers,0,86.39,5.25,10,5,Household,Silver
+C0577,0,High-Value Explorers,0,263.78,8.33,9,4,Meat,Platinum
+C0578,5,Premium PersonalCare Shoppers,0,101.76,9.0,3,3,Household,Silver
+C0579,3,Mid-Value Multi-Category,0,108.65,7.67,9,4,Frozen,Gold
+C0580,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0581,4,Budget Pantry Specialists,0,32.98,7.5,5,4,Produce,Silver
+C0582,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0583,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0584,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0585,0,High-Value Explorers,0,52.81,3.0,3,3,Meat,Platinum
+C0586,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0587,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0588,4,Budget Pantry Specialists,0,96.88,14.0,3,2,Pantry,Bronze
+C0589,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0590,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0591,5,Premium PersonalCare Shoppers,0,340.51,8.0,2,2,PersonalCare,Platinum
+C0592,5,Premium PersonalCare Shoppers,0,117.44,8.25,12,4,PersonalCare,Silver
+C0593,5,Premium PersonalCare Shoppers,0,125.66,10.0,11,5,PersonalCare,Bronze
+C0594,5,Premium PersonalCare Shoppers,0,13.03,1.0,1,1,PersonalCare,Silver
+C0595,4,Budget Pantry Specialists,0,53.64,6.5,5,4,Pantry,Bronze
+C0596,0,High-Value Explorers,0,81.12,10.25,14,5,Meat,Bronze
+C0597,0,High-Value Explorers,0,141.78,4.0,3,1,Meat,Gold
+C0598,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0599,2,Budget Beverages Specialists,0,63.9,6.5,7,3,Beverages,Platinum
+C0600,5,Premium PersonalCare Shoppers,0,316.97,14.0,6,3,PersonalCare,Silver
+C0601,0,High-Value Explorers,0,68.41,4.5,4,3,Meat,Silver
+C0602,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0603,5,Premium PersonalCare Shoppers,0,204.08,9.0,7,4,PersonalCare,Platinum
+C0604,0,High-Value Explorers,0,76.82,11.0,9,6,Beverages,Gold
+C0605,0,High-Value Explorers,0,135.28,3.0,2,2,Meat,Platinum
+C0606,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0607,0,High-Value Explorers,0,237.73,12.0,5,2,Meat,Gold
+C0608,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0609,0,High-Value Explorers,0,123.61,10.25,14,6,Meat,Gold
+C0610,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0611,3,Mid-Value Multi-Category,0,54.15,7.0,2,2,Frozen,Silver
+C0612,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0613,0,High-Value Explorers,0,118.9,8.0,4,2,Meat,Platinum
+C0614,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0615,3,Mid-Value Multi-Category,0,103.28,13.5,8,5,Frozen,Bronze
+C0616,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0617,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0618,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0619,5,Premium PersonalCare Shoppers,0,157.68,13.0,10,6,Household,Bronze
+C0620,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0621,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0622,5,Premium PersonalCare Shoppers,0,108.45,7.0,3,2,PersonalCare,Silver
+C0623,3,Mid-Value Multi-Category,0,110.96,7.5,6,4,Beverages,Platinum
+C0624,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0625,0,High-Value Explorers,0,139.22,7.0,2,2,Meat,Platinum
+C0626,2,Budget Beverages Specialists,0,46.84,11.0,4,2,Beverages,Silver
+C0627,5,Premium PersonalCare Shoppers,0,56.99,4.0,3,2,Household,Gold
+C0628,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0629,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0630,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0631,5,Premium PersonalCare Shoppers,0,590.95,17.0,6,2,PersonalCare,Platinum
+C0632,2,Budget Beverages Specialists,0,4.78,1.0,1,1,Dairy,Gold
+C0633,2,Budget Beverages Specialists,0,35.45,7.0,4,3,Bakery,Bronze
+C0634,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0635,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0636,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0637,3,Mid-Value Multi-Category,0,65.49,8.25,14,6,Frozen,Silver
+C0638,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0639,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0640,3,Mid-Value Multi-Category,0,59.68,6.5,6,3,Frozen,Gold
+C0641,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0642,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0643,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0644,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0645,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0646,0,High-Value Explorers,0,102.51,10.67,11,8,Frozen,Gold
+C0647,5,Premium PersonalCare Shoppers,0,91.01,8.0,10,6,Household,Bronze
+C0648,0,High-Value Explorers,0,103.04,9.0,9,4,Meat,Silver
+C0649,5,Premium PersonalCare Shoppers,0,243.4,12.0,4,2,PersonalCare,Silver
+C0650,0,High-Value Explorers,0,116.44,11.33,16,8,Pantry,Bronze
+C0651,2,Budget Beverages Specialists,0,66.84,10.0,5,3,Dairy,Silver
+C0652,5,Premium PersonalCare Shoppers,0,169.54,14.0,10,4,PersonalCare,Gold
+C0653,4,Budget Pantry Specialists,0,61.6,8.0,6,4,Produce,Silver
+C0654,4,Budget Pantry Specialists,0,28.04,4.0,5,4,Pantry,Bronze
+C0655,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0656,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0657,2,Budget Beverages Specialists,0,168.73,19.0,6,3,Beverages,Gold
+C0658,0,High-Value Explorers,0,89.32,11.5,8,4,Meat,Bronze
+C0659,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0660,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0661,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0662,0,High-Value Explorers,0,129.18,10.8,22,6,Meat,Gold
+C0663,2,Budget Beverages Specialists,0,59.84,10.5,8,4,Beverages,Bronze
+C0664,2,Budget Beverages Specialists,0,35.56,7.67,9,5,Beverages,Bronze
+C0665,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0666,2,Budget Beverages Specialists,0,50.87,8.0,4,3,Bakery,Gold
+C0667,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0668,2,Budget Beverages Specialists,0,92.9,9.33,11,5,Beverages,Platinum
+C0669,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0670,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0671,5,Premium PersonalCare Shoppers,0,36.06,5.0,7,4,Beverages,Bronze
+C0672,3,Mid-Value Multi-Category,0,83.65,11.0,6,3,Beverages,Silver
+C0673,0,High-Value Explorers,0,169.8,9.0,5,3,Pantry,Platinum
+C0674,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0675,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0676,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0677,3,Mid-Value Multi-Category,0,84.01,7.0,3,3,Snacks,Platinum
+C0678,2,Budget Beverages Specialists,0,78.18,13.0,5,2,Beverages,Silver
+C0679,0,High-Value Explorers,0,102.06,8.6,18,7,Meat,Bronze
+C0680,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0681,5,Premium PersonalCare Shoppers,0,73.96,7.0,4,3,Household,Bronze
+C0682,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0683,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0684,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0685,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0686,3,Mid-Value Multi-Category,0,134.47,18.0,6,2,Frozen,Bronze
+C0687,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0688,5,Premium PersonalCare Shoppers,0,398.45,13.0,5,3,Household,Platinum
+C0689,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0690,0,High-Value Explorers,0,61.1,5.8,14,5,Household,Silver
+C0691,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0692,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0693,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0694,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0695,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0696,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0697,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0698,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0699,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0700,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0701,3,Mid-Value Multi-Category,0,74.83,8.67,11,5,Beverages,Bronze
+C0702,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0703,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0704,2,Budget Beverages Specialists,0,54.3,5.67,7,4,Dairy,Gold
+C0705,4,Budget Pantry Specialists,0,29.74,6.0,2,1,Produce,Bronze
+C0706,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0707,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0708,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0709,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0710,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0711,5,Premium PersonalCare Shoppers,0,115.82,5.0,3,2,Household,Platinum
+C0712,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0713,0,High-Value Explorers,0,252.91,9.0,7,4,Meat,Gold
+C0714,4,Budget Pantry Specialists,0,159.95,10.0,4,3,Pantry,Platinum
+C0715,3,Mid-Value Multi-Category,0,31.66,5.0,4,2,Snacks,Gold
+C0716,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0717,5,Premium PersonalCare Shoppers,0,116.86,9.33,12,5,Household,Silver
+C0718,5,Premium PersonalCare Shoppers,0,95.34,6.5,5,4,PersonalCare,Bronze
+C0719,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0720,0,High-Value Explorers,0,162.33,10.0,6,5,Meat,Platinum
+C0721,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0722,5,Premium PersonalCare Shoppers,0,90.56,8.0,10,6,Household,Silver
+C0723,0,High-Value Explorers,0,79.38,11.0,17,7,Pantry,Bronze
+C0724,5,Premium PersonalCare Shoppers,0,250.08,11.0,5,2,Household,Platinum
+C0725,2,Budget Beverages Specialists,0,55.49,8.5,7,5,Dairy,Bronze
+C0726,5,Premium PersonalCare Shoppers,0,79.05,7.25,12,5,PersonalCare,Bronze
+C0727,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0728,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0729,5,Premium PersonalCare Shoppers,0,147.7,10.25,15,5,PersonalCare,Silver
+C0730,2,Budget Beverages Specialists,0,30.4,4.0,3,2,Dairy,Silver
+C0731,2,Budget Beverages Specialists,0,5.68,1.0,1,1,Bakery,Bronze
+C0732,5,Premium PersonalCare Shoppers,0,214.66,15.0,6,2,PersonalCare,Bronze
+C0733,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0734,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0735,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0736,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0737,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0738,0,High-Value Explorers,0,116.78,12.5,10,5,Meat,Bronze
+C0739,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0740,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0741,5,Premium PersonalCare Shoppers,0,108.12,12.5,19,7,PersonalCare,Bronze
+C0742,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0743,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0744,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0745,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0746,5,Premium PersonalCare Shoppers,0,111.88,10.0,5,2,Household,Silver
+C0747,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0748,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0749,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0750,5,Premium PersonalCare Shoppers,0,158.54,8.0,2,2,Household,Gold
+C0751,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0752,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0753,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0754,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0755,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0756,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0757,0,High-Value Explorers,0,71.25,10.0,4,3,Meat,Bronze
+C0758,0,High-Value Explorers,0,290.0,13.0,9,6,Meat,Platinum
+C0759,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0760,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0761,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0762,5,Premium PersonalCare Shoppers,0,62.05,7.33,11,7,Household,Bronze
+C0763,5,Premium PersonalCare Shoppers,0,106.99,10.0,5,2,PersonalCare,Bronze
+C0764,5,Premium PersonalCare Shoppers,0,27.3,2.0,1,1,Household,Bronze
+C0765,0,High-Value Explorers,0,287.15,13.5,9,5,Meat,Platinum
+C0766,2,Budget Beverages Specialists,0,35.34,7.0,3,2,Beverages,Bronze
+C0767,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0768,5,Premium PersonalCare Shoppers,0,85.89,6.0,13,6,Household,Bronze
+C0769,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0770,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0771,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0772,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0773,5,Premium PersonalCare Shoppers,0,114.33,9.5,21,8,Household,Silver
+C0774,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0775,5,Premium PersonalCare Shoppers,0,74.07,9.0,3,2,PersonalCare,Bronze
+C0776,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0777,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0778,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0779,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0780,2,Budget Beverages Specialists,0,52.04,6.0,2,2,Dairy,Gold
+C0781,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0782,2,Budget Beverages Specialists,0,72.01,5.0,2,2,Dairy,Platinum
+C0783,0,High-Value Explorers,0,211.72,12.5,8,5,Household,Silver
+C0784,0,High-Value Explorers,0,116.64,12.5,8,4,Meat,Silver
+C0785,5,Premium PersonalCare Shoppers,0,260.9,10.83,27,9,Household,Platinum
+C0786,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0787,0,High-Value Explorers,0,102.08,11.5,7,4,Meat,Gold
+C0788,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0789,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0790,0,High-Value Explorers,0,125.21,14.0,13,8,PersonalCare,Silver
+C0791,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0792,5,Premium PersonalCare Shoppers,0,141.22,10.0,13,6,Household,Silver
+C0793,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0794,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0795,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0796,0,High-Value Explorers,0,57.76,4.67,9,5,Meat,Bronze
+C0797,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0798,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0799,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0800,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0801,2,Budget Beverages Specialists,0,67.45,10.0,5,4,Bakery,Gold
+C0802,5,Premium PersonalCare Shoppers,0,191.48,11.0,5,2,Household,Bronze
+C0803,3,Mid-Value Multi-Category,0,100.85,14.0,4,4,Beverages,Gold
+C0804,3,Mid-Value Multi-Category,0,115.7,11.0,10,6,Beverages,Silver
+C0805,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0806,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0807,3,Mid-Value Multi-Category,0,40.49,8.0,3,1,Snacks,Silver
+C0808,2,Budget Beverages Specialists,0,50.06,9.0,8,5,Beverages,Bronze
+C0809,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0810,4,Budget Pantry Specialists,0,12.57,5.0,2,1,Produce,Platinum
+C0811,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0812,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0813,3,Mid-Value Multi-Category,0,153.95,8.0,7,4,Frozen,Platinum
+C0814,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0815,3,Mid-Value Multi-Category,0,27.52,4.67,7,4,Frozen,Bronze
+C0816,4,Budget Pantry Specialists,0,56.3,8.0,4,2,Pantry,Gold
+C0817,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0818,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0819,0,High-Value Explorers,0,63.86,6.0,10,5,Pantry,Silver
+C0820,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0821,5,Premium PersonalCare Shoppers,0,134.08,15.0,10,6,PersonalCare,Bronze
+C0822,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0823,2,Budget Beverages Specialists,0,46.19,9.0,7,3,Dairy,Bronze
+C0824,5,Premium PersonalCare Shoppers,0,155.4,12.5,9,6,Household,Silver
+C0825,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0826,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0827,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0828,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0829,5,Premium PersonalCare Shoppers,0,161.56,6.0,3,2,PersonalCare,Gold
+C0830,3,Mid-Value Multi-Category,0,45.75,7.0,9,5,Frozen,Bronze
+C0831,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0832,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0833,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0834,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0835,0,High-Value Explorers,0,85.76,6.5,13,7,Household,Gold
+C0836,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0837,3,Mid-Value Multi-Category,0,34.42,5.0,4,3,Frozen,Gold
+C0838,0,High-Value Explorers,0,111.9,5.5,5,4,Meat,Platinum
+C0839,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0840,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0841,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0842,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0843,3,Mid-Value Multi-Category,0,69.96,8.0,8,4,Beverages,Silver
+C0844,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0845,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0846,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0847,5,Premium PersonalCare Shoppers,0,89.26,9.33,10,7,PersonalCare,Bronze
+C0848,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0849,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0850,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0851,4,Budget Pantry Specialists,0,68.68,9.5,8,4,Pantry,Bronze
+C0852,5,Premium PersonalCare Shoppers,0,78.4,7.0,8,2,PersonalCare,Bronze
+C0853,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0854,5,Premium PersonalCare Shoppers,0,258.76,14.0,4,2,Household,Platinum
+C0855,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0856,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0857,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0858,3,Mid-Value Multi-Category,0,28.97,4.0,4,2,Snacks,Gold
+C0859,3,Mid-Value Multi-Category,0,55.09,12.0,10,7,Beverages,Bronze
+C0860,2,Budget Beverages Specialists,0,42.7,5.33,6,5,Beverages,Silver
+C0861,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0862,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0863,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0864,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0865,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0866,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0867,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0868,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0869,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0870,0,High-Value Explorers,0,102.94,14.0,4,3,Meat,Bronze
+C0871,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0872,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0873,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0874,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0875,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0876,2,Budget Beverages Specialists,0,61.55,9.0,4,2,Beverages,Gold
+C0877,5,Premium PersonalCare Shoppers,0,219.25,11.0,3,2,PersonalCare,Bronze
+C0878,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0879,2,Budget Beverages Specialists,0,75.4,10.33,11,5,Dairy,Silver
+C0880,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0881,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0882,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0883,5,Premium PersonalCare Shoppers,0,214.12,9.0,5,3,PersonalCare,Platinum
+C0884,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0885,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0886,0,High-Value Explorers,0,155.48,13.5,7,6,Meat,Bronze
+C0887,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0888,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0889,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0890,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0891,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0892,4,Budget Pantry Specialists,0,72.79,7.0,11,5,Pantry,Platinum
+C0893,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0894,0,High-Value Explorers,0,160.79,14.5,10,5,Meat,Bronze
+C0895,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0896,3,Mid-Value Multi-Category,0,176.71,16.0,6,3,Frozen,Gold
+C0897,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0898,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0899,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0900,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0901,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0902,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0903,2,Budget Beverages Specialists,0,33.14,7.5,5,3,Beverages,Bronze
+C0904,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0905,3,Mid-Value Multi-Category,0,156.62,7.0,2,2,Frozen,Platinum
+C0906,2,Budget Beverages Specialists,0,67.86,7.0,6,3,Dairy,Silver
+C0907,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0908,3,Mid-Value Multi-Category,0,40.6,6.0,2,2,Beverages,Bronze
+C0909,3,Mid-Value Multi-Category,0,89.38,7.0,4,3,Household,Bronze
+C0910,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0911,0,High-Value Explorers,0,191.5,11.0,7,5,Meat,Gold
+C0912,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0913,5,Premium PersonalCare Shoppers,0,626.15,17.0,6,3,PersonalCare,Platinum
+C0914,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0915,0,High-Value Explorers,0,157.32,9.0,8,6,Meat,Platinum
+C0916,0,High-Value Explorers,0,389.68,12.0,5,3,Meat,Platinum
+C0917,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0918,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0919,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0920,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0921,3,Mid-Value Multi-Category,0,67.88,7.0,9,5,Frozen,Bronze
+C0922,5,Premium PersonalCare Shoppers,0,88.74,5.5,10,5,PersonalCare,Gold
+C0923,5,Premium PersonalCare Shoppers,0,71.32,3.0,2,2,PersonalCare,Silver
+C0924,0,High-Value Explorers,0,146.06,12.0,15,7,Meat,Silver
+C0925,0,High-Value Explorers,0,57.13,6.33,8,7,Meat,Bronze
+C0926,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0927,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0928,2,Budget Beverages Specialists,0,155.74,16.0,4,3,Dairy,Gold
+C0929,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0930,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0931,0,High-Value Explorers,0,128.98,12.5,9,5,Meat,Bronze
+C0932,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0933,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0934,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0935,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0936,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0937,0,High-Value Explorers,0,136.11,10.67,10,6,Pantry,Platinum
+C0938,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0939,5,Premium PersonalCare Shoppers,0,69.87,5.0,3,2,Household,Gold
+C0940,0,High-Value Explorers,0,76.62,9.5,8,6,Pantry,Bronze
+C0941,5,Premium PersonalCare Shoppers,0,54.61,5.0,7,4,Household,Bronze
+C0942,5,Premium PersonalCare Shoppers,0,178.79,13.5,9,5,PersonalCare,Gold
+C0943,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0944,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0945,0,High-Value Explorers,0,125.7,7.5,7,5,Meat,Silver
+C0946,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0947,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0948,5,Premium PersonalCare Shoppers,0,79.04,6.0,4,2,Household,Gold
+C0949,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0950,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0951,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0952,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0953,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0954,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0955,3,Mid-Value Multi-Category,0,193.5,13.0,5,3,Frozen,Platinum
+C0956,0,High-Value Explorers,0,347.94,16.0,6,3,Meat,Gold
+C0957,0,High-Value Explorers,0,212.82,15.0,6,5,Pantry,Gold
+C0958,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0959,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0960,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0961,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0962,3,Mid-Value Multi-Category,0,70.49,7.0,12,6,Frozen,Silver
+C0963,2,Budget Beverages Specialists,0,33.76,8.0,3,3,Bakery,Bronze
+C0964,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0965,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0966,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0967,5,Premium PersonalCare Shoppers,0,151.47,7.33,9,7,Household,Platinum
+C0968,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0969,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0970,3,Mid-Value Multi-Category,0,40.21,7.67,9,7,Snacks,Bronze
+C0971,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0972,0,High-Value Explorers,0,98.77,8.6,18,6,Meat,Bronze
+C0973,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0974,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0975,5,Premium PersonalCare Shoppers,0,36.22,4.0,4,3,PersonalCare,Bronze
+C0976,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0977,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0978,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0979,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0980,5,Premium PersonalCare Shoppers,0,65.09,8.5,18,5,Household,Bronze
+C0981,0,High-Value Explorers,0,250.13,11.0,21,8,PersonalCare,Platinum
+C0982,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0983,5,Premium PersonalCare Shoppers,0,172.38,7.5,7,6,PersonalCare,Gold
+C0984,3,Mid-Value Multi-Category,0,35.43,3.0,6,4,Frozen,Silver
+C0985,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0986,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0987,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0988,3,Mid-Value Multi-Category,0,9.0,3.0,1,1,Snacks,Bronze
+C0989,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0990,0,High-Value Explorers,0,129.57,10.5,16,8,PersonalCare,Gold
+C0991,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0992,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0993,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C0994,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0995,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C0996,2,Budget Beverages Specialists,0,54.49,15.0,4,2,Dairy,Silver
+C0997,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C0998,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C0999,0,High-Value Explorers,0,87.32,4.67,7,5,Meat,Platinum
+C1000,4,Budget Pantry Specialists,0,100.96,17.0,5,2,Pantry,Bronze
+C1001,2,Budget Beverages Specialists,0,39.95,8.0,7,4,Dairy,Bronze
+C1002,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1003,2,Budget Beverages Specialists,0,61.84,8.0,3,2,Dairy,Bronze
+C1004,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1005,0,High-Value Explorers,0,136.11,13.0,15,7,Pantry,Silver
+C1006,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1007,5,Premium PersonalCare Shoppers,0,187.72,7.75,15,6,Household,Platinum
+C1008,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1009,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1010,5,Premium PersonalCare Shoppers,0,170.44,7.0,4,2,PersonalCare,Silver
+C1011,3,Mid-Value Multi-Category,0,59.93,11.0,5,2,Snacks,Silver
+C1012,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1013,2,Budget Beverages Specialists,0,40.46,5.0,2,2,Beverages,Silver
+C1014,2,Budget Beverages Specialists,0,69.36,6.5,6,3,Dairy,Platinum
+C1015,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1016,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1017,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1018,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1019,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1020,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1021,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1022,5,Premium PersonalCare Shoppers,0,36.54,1.0,1,1,PersonalCare,Gold
+C1023,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1024,2,Budget Beverages Specialists,0,41.41,9.0,4,2,Beverages,Silver
+C1025,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1026,4,Budget Pantry Specialists,0,84.2,15.0,6,4,Produce,Bronze
+C1027,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1028,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1029,2,Budget Beverages Specialists,0,28.22,4.0,3,2,Beverages,Gold
+C1030,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1031,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1032,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1033,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1034,4,Budget Pantry Specialists,0,85.83,6.0,2,2,Pantry,Platinum
+C1035,2,Budget Beverages Specialists,0,177.04,21.0,6,4,Beverages,Silver
+C1036,5,Premium PersonalCare Shoppers,0,145.5,13.0,4,2,Household,Silver
+C1037,2,Budget Beverages Specialists,0,83.51,17.0,12,4,Dairy,Bronze
+C1038,2,Budget Beverages Specialists,0,53.45,7.0,3,3,Dairy,Silver
+C1039,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1040,0,High-Value Explorers,0,27.58,4.0,3,2,Meat,Bronze
+C1041,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1042,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1043,3,Mid-Value Multi-Category,0,94.12,8.0,4,1,Frozen,Silver
+C1044,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1045,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1046,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1047,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1048,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1049,5,Premium PersonalCare Shoppers,0,262.5,10.0,6,2,PersonalCare,Gold
+C1050,4,Budget Pantry Specialists,0,57.7,9.5,7,4,Household,Bronze
+C1051,0,High-Value Explorers,0,32.27,6.0,7,6,Beverages,Silver
+C1052,5,Premium PersonalCare Shoppers,0,44.59,6.0,3,2,Household,Bronze
+C1053,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1054,2,Budget Beverages Specialists,0,6.12,3.0,1,1,Beverages,Bronze
+C1055,2,Budget Beverages Specialists,0,68.06,16.0,6,3,Bakery,Bronze
+C1056,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1057,0,High-Value Explorers,0,256.01,12.5,10,5,Meat,Platinum
+C1058,0,High-Value Explorers,0,89.5,8.33,12,7,PersonalCare,Bronze
+C1059,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1060,3,Mid-Value Multi-Category,0,205.79,11.0,4,3,Frozen,Gold
+C1061,5,Premium PersonalCare Shoppers,0,169.64,6.83,18,8,PersonalCare,Platinum
+C1062,5,Premium PersonalCare Shoppers,0,234.55,12.0,5,3,Household,Silver
+C1063,5,Premium PersonalCare Shoppers,0,75.2,6.0,3,3,PersonalCare,Bronze
+C1064,5,Premium PersonalCare Shoppers,0,113.19,8.0,9,5,PersonalCare,Silver
+C1065,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1066,5,Premium PersonalCare Shoppers,0,108.19,5.75,10,7,PersonalCare,Platinum
+C1067,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1068,0,High-Value Explorers,0,91.01,4.0,5,3,Meat,Silver
+C1069,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1070,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1071,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1072,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1073,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1074,5,Premium PersonalCare Shoppers,0,318.01,6.0,2,1,PersonalCare,Platinum
+C1075,0,High-Value Explorers,0,101.31,5.0,3,3,Meat,Gold
+C1076,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1077,2,Budget Beverages Specialists,0,34.53,11.0,4,3,Dairy,Silver
+C1078,3,Mid-Value Multi-Category,0,33.91,9.0,3,3,Frozen,Silver
+C1079,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1080,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1081,2,Budget Beverages Specialists,0,80.44,12.5,11,5,Dairy,Bronze
+C1082,5,Premium PersonalCare Shoppers,0,42.27,1.0,1,1,Household,Platinum
+C1083,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1084,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1085,2,Budget Beverages Specialists,0,85.83,5.0,3,2,Beverages,Platinum
+C1086,2,Budget Beverages Specialists,0,80.26,8.0,4,2,Beverages,Gold
+C1087,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1088,2,Budget Beverages Specialists,0,110.23,12.0,5,3,Beverages,Gold
+C1089,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1090,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1091,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1092,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1093,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1094,3,Mid-Value Multi-Category,0,71.42,14.0,5,4,Snacks,Bronze
+C1095,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1096,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1097,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1098,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1099,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1100,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1101,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1102,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1103,5,Premium PersonalCare Shoppers,0,146.51,8.0,9,6,Household,Gold
+C1104,4,Budget Pantry Specialists,0,150.44,10.0,5,2,Pantry,Gold
+C1105,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1106,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1107,2,Budget Beverages Specialists,0,39.9,6.5,6,5,Pantry,Bronze
+C1108,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1109,2,Budget Beverages Specialists,0,101.04,10.0,5,3,Dairy,Platinum
+C1110,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1111,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1112,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1113,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1114,3,Mid-Value Multi-Category,0,77.63,7.0,2,1,Snacks,Platinum
+C1115,5,Premium PersonalCare Shoppers,0,172.51,7.0,4,3,Household,Platinum
+C1116,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1117,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1118,3,Mid-Value Multi-Category,0,110.26,8.0,3,2,Beverages,Gold
+C1119,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1120,4,Budget Pantry Specialists,0,16.22,1.0,1,1,Pantry,Gold
+C1121,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1122,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1123,5,Premium PersonalCare Shoppers,0,265.41,15.0,6,3,Household,Gold
+C1124,2,Budget Beverages Specialists,0,29.51,7.5,4,3,Bakery,Bronze
+C1125,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1126,3,Mid-Value Multi-Category,0,44.64,4.0,2,2,Beverages,Silver
+C1127,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1128,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1129,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1130,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1131,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1132,0,High-Value Explorers,0,224.27,14.0,5,2,Meat,Silver
+C1133,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1134,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1135,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1136,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1137,2,Budget Beverages Specialists,0,124.24,14.0,6,4,Beverages,Silver
+C1138,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1139,0,High-Value Explorers,0,56.78,6.5,6,5,Meat,Bronze
+C1140,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1141,5,Premium PersonalCare Shoppers,0,137.79,8.5,6,3,PersonalCare,Bronze
+C1142,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1143,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1144,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1145,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1146,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1147,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1148,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1149,0,High-Value Explorers,0,94.15,11.0,4,2,Meat,Silver
+C1150,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1151,0,High-Value Explorers,0,186.35,13.0,5,3,Meat,Bronze
+C1152,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1153,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1154,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1155,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1156,4,Budget Pantry Specialists,0,15.08,6.0,3,1,Produce,Bronze
+C1157,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1158,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1159,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1160,0,High-Value Explorers,0,106.84,6.6,15,8,Household,Gold
+C1161,3,Mid-Value Multi-Category,0,40.62,8.0,2,2,Snacks,Bronze
+C1162,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1163,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1164,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1165,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1166,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1167,3,Mid-Value Multi-Category,0,52.84,5.0,3,3,Beverages,Gold
+C1168,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1169,0,High-Value Explorers,0,116.59,8.0,19,7,Meat,Gold
+C1170,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1171,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1172,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1173,0,High-Value Explorers,0,66.76,10.0,15,7,Pantry,Bronze
+C1174,4,Budget Pantry Specialists,0,137.94,12.0,3,3,Meat,Gold
+C1175,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1176,5,Premium PersonalCare Shoppers,0,85.26,5.0,2,2,PersonalCare,Gold
+C1177,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1178,0,High-Value Explorers,0,108.16,8.0,13,8,Meat,Bronze
+C1179,2,Budget Beverages Specialists,0,40.04,6.0,3,2,Beverages,Bronze
+C1180,2,Budget Beverages Specialists,0,65.41,8.0,2,2,Dairy,Bronze
+C1181,5,Premium PersonalCare Shoppers,0,291.36,8.0,2,2,PersonalCare,Gold
+C1182,3,Mid-Value Multi-Category,0,89.85,10.33,12,3,Frozen,Bronze
+C1183,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1184,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1185,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1186,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1187,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1188,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1189,4,Budget Pantry Specialists,0,50.87,7.0,2,2,Pantry,Bronze
+C1190,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1191,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1192,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1193,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1194,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1195,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1196,5,Premium PersonalCare Shoppers,0,152.76,14.5,9,3,Household,Bronze
+C1197,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1198,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1199,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1200,0,High-Value Explorers,0,62.72,7.0,12,10,Beverages,Gold
+C1201,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1202,0,High-Value Explorers,0,74.57,8.0,5,2,Meat,Silver
+C1203,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1204,2,Budget Beverages Specialists,0,155.14,10.0,5,4,Beverages,Gold
+C1205,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1206,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1207,4,Budget Pantry Specialists,0,30.62,5.0,2,1,Pantry,Silver
+C1208,5,Premium PersonalCare Shoppers,0,195.38,8.0,3,2,PersonalCare,Silver
+C1209,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1210,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1211,4,Budget Pantry Specialists,0,26.32,4.5,4,3,Produce,Gold
+C1212,5,Premium PersonalCare Shoppers,0,123.11,8.5,7,4,Household,Gold
+C1213,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1214,5,Premium PersonalCare Shoppers,0,117.74,9.0,7,5,PersonalCare,Bronze
+C1215,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1216,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1217,0,High-Value Explorers,0,85.08,11.67,14,7,Meat,Bronze
+C1218,0,High-Value Explorers,0,63.61,6.0,8,4,Meat,Silver
+C1219,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1220,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1221,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1222,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1223,2,Budget Beverages Specialists,0,43.9,7.0,3,2,Dairy,Gold
+C1224,5,Premium PersonalCare Shoppers,0,97.94,8.0,10,5,PersonalCare,Silver
+C1225,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1226,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1227,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1228,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1229,5,Premium PersonalCare Shoppers,0,218.13,10.5,10,7,PersonalCare,Platinum
+C1230,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1231,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1232,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1233,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1234,5,Premium PersonalCare Shoppers,0,187.76,12.2,22,7,PersonalCare,Silver
+C1235,5,Premium PersonalCare Shoppers,0,30.8,3.0,3,3,Household,Bronze
+C1236,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1237,3,Mid-Value Multi-Category,0,6.53,4.0,4,2,Beverages,Bronze
+C1238,4,Budget Pantry Specialists,0,6.72,4.0,1,1,Pantry,Silver
+C1239,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1240,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1241,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1242,5,Premium PersonalCare Shoppers,0,161.44,16.0,5,3,Household,Bronze
+C1243,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1244,5,Premium PersonalCare Shoppers,0,85.66,8.0,4,3,Household,Bronze
+C1245,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1246,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1247,5,Premium PersonalCare Shoppers,0,183.42,8.0,6,4,PersonalCare,Silver
+C1248,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1249,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1250,5,Premium PersonalCare Shoppers,0,146.3,8.0,6,3,Household,Platinum
+C1251,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1252,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1253,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1254,2,Budget Beverages Specialists,0,66.47,10.0,4,2,Beverages,Silver
+C1255,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1256,0,High-Value Explorers,0,91.05,4.0,5,3,Meat,Gold
+C1257,2,Budget Beverages Specialists,0,41.98,5.0,3,2,Beverages,Gold
+C1258,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1259,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1260,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1261,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1262,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1263,2,Budget Beverages Specialists,0,96.72,17.0,6,3,Dairy,Bronze
+C1264,4,Budget Pantry Specialists,0,41.09,3.0,4,3,Pantry,Platinum
+C1265,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1266,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1267,2,Budget Beverages Specialists,0,38.81,9.0,6,2,Bakery,Bronze
+C1268,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1269,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1270,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1271,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1272,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1273,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1274,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1275,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1276,4,Budget Pantry Specialists,0,40.92,4.0,2,2,Pantry,Bronze
+C1277,5,Premium PersonalCare Shoppers,0,203.56,11.0,4,2,PersonalCare,Bronze
+C1278,4,Budget Pantry Specialists,0,75.75,12.0,4,2,Pantry,Bronze
+C1279,4,Budget Pantry Specialists,0,26.48,5.0,2,2,Produce,Gold
+C1280,0,High-Value Explorers,0,194.49,17.0,11,6,Pantry,Silver
+C1281,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1282,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1283,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1284,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1285,2,Budget Beverages Specialists,0,8.52,2.0,1,1,Bakery,Platinum
+C1286,3,Mid-Value Multi-Category,0,68.2,6.0,3,3,Frozen,Platinum
+C1287,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1288,2,Budget Beverages Specialists,0,76.75,19.0,6,4,Beverages,Bronze
+C1289,2,Budget Beverages Specialists,0,21.39,3.0,2,2,Beverages,Silver
+C1290,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1291,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1292,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1293,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1294,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1295,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1296,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1297,5,Premium PersonalCare Shoppers,0,140.36,10.2,20,6,PersonalCare,Bronze
+C1298,2,Budget Beverages Specialists,0,68.2,15.0,6,3,Beverages,Bronze
+C1299,0,High-Value Explorers,0,54.29,5.0,7,7,Beverages,Gold
+C1300,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1301,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1302,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1303,5,Premium PersonalCare Shoppers,0,152.41,6.0,6,6,PersonalCare,Gold
+C1304,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1305,2,Budget Beverages Specialists,0,138.9,14.0,5,3,Dairy,Gold
+C1306,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1307,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1308,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1309,0,High-Value Explorers,0,96.23,14.0,5,3,Meat,Bronze
+C1310,2,Budget Beverages Specialists,0,100.17,8.0,2,2,Dairy,Platinum
+C1311,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1312,2,Budget Beverages Specialists,0,102.72,6.0,2,1,Dairy,Platinum
+C1313,5,Premium PersonalCare Shoppers,0,329.55,14.0,6,2,PersonalCare,Silver
+C1314,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1315,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1316,0,High-Value Explorers,0,93.37,9.0,5,4,Meat,Silver
+C1317,0,High-Value Explorers,0,130.36,10.2,17,8,Meat,Silver
+C1318,3,Mid-Value Multi-Category,0,9.34,4.0,2,2,Snacks,Bronze
+C1319,0,High-Value Explorers,0,152.35,11.0,19,6,Meat,Gold
+C1320,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1321,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1322,5,Premium PersonalCare Shoppers,0,44.56,7.0,7,6,Household,Silver
+C1323,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1324,5,Premium PersonalCare Shoppers,0,153.97,7.0,2,2,PersonalCare,Gold
+C1325,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1326,3,Mid-Value Multi-Category,0,79.17,6.67,8,6,Frozen,Gold
+C1327,0,High-Value Explorers,0,131.12,13.0,4,3,Meat,Bronze
+C1328,2,Budget Beverages Specialists,0,64.42,9.0,4,3,Dairy,Silver
+C1329,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1330,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1331,5,Premium PersonalCare Shoppers,0,105.07,5.0,2,1,Household,Gold
+C1332,3,Mid-Value Multi-Category,0,66.96,8.0,3,3,Frozen,Silver
+C1333,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1334,4,Budget Pantry Specialists,0,160.13,11.0,5,4,Pantry,Platinum
+C1335,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1336,2,Budget Beverages Specialists,0,51.54,6.0,2,1,Bakery,Gold
+C1337,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1338,5,Premium PersonalCare Shoppers,0,47.4,5.25,10,5,PersonalCare,Silver
+C1339,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1340,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1341,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1342,5,Premium PersonalCare Shoppers,0,332.48,22.0,6,3,Household,Gold
+C1343,5,Premium PersonalCare Shoppers,0,147.61,9.0,4,3,Household,Silver
+C1344,2,Budget Beverages Specialists,0,31.98,4.75,9,5,Beverages,Silver
+C1345,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1346,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1347,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1348,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1349,5,Premium PersonalCare Shoppers,0,41.18,5.5,6,6,Household,Silver
+C1350,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1351,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1352,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1353,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1354,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1355,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1356,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1357,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1358,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1359,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1360,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1361,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1362,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1363,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1364,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1365,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1366,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1367,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1368,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1369,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1370,2,Budget Beverages Specialists,0,28.84,6.0,2,1,Beverages,Bronze
+C1371,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1372,2,Budget Beverages Specialists,0,102.22,11.0,5,3,Dairy,Platinum
+C1373,0,High-Value Explorers,0,85.32,10.0,7,5,Meat,Silver
+C1374,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1375,3,Mid-Value Multi-Category,0,78.66,8.0,3,2,Snacks,Platinum
+C1376,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1377,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1378,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1379,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1380,3,Mid-Value Multi-Category,0,168.51,10.0,5,3,Frozen,Silver
+C1381,2,Budget Beverages Specialists,0,47.78,5.5,5,3,Dairy,Silver
+C1382,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1383,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1384,5,Premium PersonalCare Shoppers,0,106.9,2.0,1,1,PersonalCare,Platinum
+C1385,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1386,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1387,3,Mid-Value Multi-Category,0,102.74,9.0,3,3,Frozen,Gold
+C1388,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1389,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1390,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1391,5,Premium PersonalCare Shoppers,0,126.75,6.67,9,5,PersonalCare,Platinum
+C1392,5,Premium PersonalCare Shoppers,0,101.55,7.33,11,4,PersonalCare,Gold
+C1393,2,Budget Beverages Specialists,0,22.37,2.67,5,3,Beverages,Bronze
+C1394,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1395,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1396,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1397,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1398,0,High-Value Explorers,0,188.04,9.0,7,4,Meat,Platinum
+C1399,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1400,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1401,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1402,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1403,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1404,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1405,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1406,3,Mid-Value Multi-Category,0,40.53,11.0,4,1,Snacks,Bronze
+C1407,3,Mid-Value Multi-Category,0,122.75,11.5,9,4,Frozen,Platinum
+C1408,2,Budget Beverages Specialists,0,66.64,9.0,13,5,Beverages,Bronze
+C1409,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1410,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1411,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1412,2,Budget Beverages Specialists,0,65.15,4.5,3,2,Dairy,Platinum
+C1413,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1414,2,Budget Beverages Specialists,0,100.3,6.5,4,3,Beverages,Platinum
+C1415,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1416,5,Premium PersonalCare Shoppers,0,247.91,9.0,3,2,PersonalCare,Gold
+C1417,4,Budget Pantry Specialists,0,87.78,12.0,6,4,Pantry,Silver
+C1418,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1419,2,Budget Beverages Specialists,0,73.75,5.0,1,1,Dairy,Gold
+C1420,5,Premium PersonalCare Shoppers,0,147.24,12.0,7,5,Bakery,Platinum
+C1421,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1422,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1423,0,High-Value Explorers,0,97.63,13.0,10,6,Meat,Silver
+C1424,5,Premium PersonalCare Shoppers,0,41.38,7.0,4,3,PersonalCare,Bronze
+C1425,5,Premium PersonalCare Shoppers,0,196.81,11.0,4,2,Household,Bronze
+C1426,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1427,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1428,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1429,5,Premium PersonalCare Shoppers,0,32.41,3.0,2,2,PersonalCare,Gold
+C1430,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1431,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1432,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1433,5,Premium PersonalCare Shoppers,0,87.93,6.33,8,5,PersonalCare,Bronze
+C1434,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1435,5,Premium PersonalCare Shoppers,0,90.58,9.0,7,5,PersonalCare,Bronze
+C1436,5,Premium PersonalCare Shoppers,0,174.5,6.0,5,4,PersonalCare,Platinum
+C1437,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1438,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1439,5,Premium PersonalCare Shoppers,0,487.76,14.0,4,2,Household,Platinum
+C1440,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1441,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1442,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1443,0,High-Value Explorers,0,125.02,9.0,15,8,Meat,Bronze
+C1444,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1445,2,Budget Beverages Specialists,0,59.43,8.0,3,2,Dairy,Bronze
+C1446,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1447,0,High-Value Explorers,0,274.38,16.0,5,3,Meat,Platinum
+C1448,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1449,0,High-Value Explorers,0,163.44,15.0,5,4,Meat,Silver
+C1450,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1451,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1452,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1453,0,High-Value Explorers,0,80.71,6.0,5,4,Meat,Gold
+C1454,0,High-Value Explorers,0,192.19,10.0,4,2,Meat,Platinum
+C1455,3,Mid-Value Multi-Category,0,61.72,11.5,10,6,Frozen,Bronze
+C1456,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1457,0,High-Value Explorers,0,55.42,6.0,5,4,Meat,Bronze
+C1458,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1459,0,High-Value Explorers,0,237.96,10.5,8,5,Meat,Platinum
+C1460,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1461,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1462,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1463,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1464,5,Premium PersonalCare Shoppers,0,97.24,10.67,14,8,PersonalCare,Bronze
+C1465,0,High-Value Explorers,0,124.47,10.0,3,3,Meat,Silver
+C1466,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1467,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1468,5,Premium PersonalCare Shoppers,0,75.92,11.33,11,5,PersonalCare,Bronze
+C1469,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1470,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1471,0,High-Value Explorers,0,332.64,10.0,5,4,Meat,Platinum
+C1472,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1473,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1474,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1475,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1476,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1477,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1478,0,High-Value Explorers,0,292.74,12.0,9,5,Frozen,Platinum
+C1479,5,Premium PersonalCare Shoppers,0,66.95,6.0,9,6,Household,Silver
+C1480,0,High-Value Explorers,0,32.64,4.5,5,4,Meat,Silver
+C1481,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1482,0,High-Value Explorers,0,86.17,9.4,16,7,PersonalCare,Bronze
+C1483,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1484,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1485,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1486,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1487,2,Budget Beverages Specialists,0,48.63,5.0,5,3,Beverages,Platinum
+C1488,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1489,5,Premium PersonalCare Shoppers,0,68.39,5.6,15,9,PersonalCare,Gold
+C1490,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1491,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1492,0,High-Value Explorers,0,159.45,6.5,6,5,Meat,Gold
+C1493,2,Budget Beverages Specialists,0,41.32,6.0,3,1,Beverages,Silver
+C1494,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1495,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1496,2,Budget Beverages Specialists,0,54.11,6.0,4,3,Beverages,Silver
+C1497,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1498,4,Budget Pantry Specialists,0,34.77,5.0,3,2,Pantry,Silver
+C1499,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1500,0,High-Value Explorers,0,69.34,7.33,11,7,Beverages,Silver
+C1501,5,Premium PersonalCare Shoppers,0,54.15,5.33,8,5,Frozen,Silver
+C1502,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1503,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1504,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1505,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1506,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1507,3,Mid-Value Multi-Category,0,134.18,6.0,3,1,Frozen,Gold
+C1508,5,Premium PersonalCare Shoppers,0,255.01,15.0,6,3,Household,Silver
+C1509,5,Premium PersonalCare Shoppers,0,99.49,12.0,6,3,PersonalCare,Bronze
+C1510,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1511,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1512,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1513,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1514,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1515,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1516,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1517,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1518,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1519,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1520,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1521,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1522,5,Premium PersonalCare Shoppers,0,111.56,8.75,17,6,Household,Silver
+C1523,5,Premium PersonalCare Shoppers,0,128.66,8.0,4,3,Household,Gold
+C1524,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1525,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1526,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1527,0,High-Value Explorers,0,59.91,8.8,15,8,PersonalCare,Bronze
+C1528,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1529,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1530,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1531,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1532,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1533,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1534,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1535,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1536,5,Premium PersonalCare Shoppers,0,194.91,9.0,5,2,Household,Silver
+C1537,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1538,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1539,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1540,0,High-Value Explorers,0,126.41,5.67,8,4,Household,Silver
+C1541,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1542,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1543,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1544,5,Premium PersonalCare Shoppers,0,25.22,2.0,2,2,PersonalCare,Bronze
+C1545,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1546,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1547,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1548,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1549,4,Budget Pantry Specialists,0,7.76,2.0,2,2,Produce,Bronze
+C1550,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1551,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1552,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1553,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1554,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1555,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1556,5,Premium PersonalCare Shoppers,0,54.5,4.0,4,4,Household,Gold
+C1557,2,Budget Beverages Specialists,0,171.72,13.0,5,3,Beverages,Platinum
+C1558,0,High-Value Explorers,0,55.53,10.67,11,5,Beverages,Silver
+C1559,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1560,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1561,3,Mid-Value Multi-Category,0,113.02,10.0,9,6,Frozen,Platinum
+C1562,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1563,0,High-Value Explorers,0,263.45,9.0,3,3,Meat,Gold
+C1564,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1565,5,Premium PersonalCare Shoppers,0,210.44,11.5,9,5,PersonalCare,Gold
+C1566,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1567,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1568,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1569,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1570,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1571,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1572,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1573,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1574,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1575,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1576,3,Mid-Value Multi-Category,0,81.0,10.0,4,3,Beverages,Bronze
+C1577,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1578,5,Premium PersonalCare Shoppers,0,187.48,9.5,7,5,PersonalCare,Gold
+C1579,5,Premium PersonalCare Shoppers,0,95.31,6.0,8,5,Household,Platinum
+C1580,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1581,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1582,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1583,0,High-Value Explorers,0,159.66,12.0,3,2,Meat,Silver
+C1584,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1585,5,Premium PersonalCare Shoppers,0,306.94,17.0,5,2,Household,Silver
+C1586,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1587,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1588,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1589,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1590,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1591,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1592,0,High-Value Explorers,0,59.6,7.2,15,9,Dairy,Bronze
+C1593,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1594,0,High-Value Explorers,0,142.11,7.0,4,2,Meat,Silver
+C1595,5,Premium PersonalCare Shoppers,0,136.7,4.0,2,2,Household,Gold
+C1596,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1597,0,High-Value Explorers,0,144.91,10.0,9,6,Meat,Bronze
+C1598,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1599,5,Premium PersonalCare Shoppers,0,99.67,5.5,5,4,Household,Gold
+C1600,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1601,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1602,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1603,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1604,5,Premium PersonalCare Shoppers,0,225.2,12.33,14,5,PersonalCare,Gold
+C1605,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1606,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1607,5,Premium PersonalCare Shoppers,0,69.33,4.0,4,3,Household,Platinum
+C1608,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1609,5,Premium PersonalCare Shoppers,0,107.46,8.5,7,5,PersonalCare,Silver
+C1610,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1611,0,High-Value Explorers,0,83.85,8.25,17,7,Meat,Bronze
+C1612,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1613,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1614,5,Premium PersonalCare Shoppers,0,127.56,10.0,8,5,PersonalCare,Bronze
+C1615,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1616,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1617,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1618,4,Budget Pantry Specialists,0,108.3,10.0,3,3,Pantry,Silver
+C1619,0,High-Value Explorers,0,211.52,9.0,3,3,Meat,Platinum
+C1620,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1621,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1622,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1623,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1624,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1625,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1626,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1627,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1628,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1629,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1630,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1631,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1632,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1633,0,High-Value Explorers,0,100.71,7.5,7,3,Meat,Silver
+C1634,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1635,2,Budget Beverages Specialists,0,42.89,5.0,2,2,Bakery,Platinum
+C1636,0,High-Value Explorers,0,134.83,7.5,6,4,Meat,Silver
+C1637,5,Premium PersonalCare Shoppers,0,43.22,7.0,7,6,PersonalCare,Silver
+C1638,3,Mid-Value Multi-Category,0,164.91,8.6,20,7,Frozen,Platinum
+C1639,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1640,5,Premium PersonalCare Shoppers,0,181.07,10.0,5,2,Household,Gold
+C1641,0,High-Value Explorers,0,183.06,8.67,9,6,Meat,Gold
+C1642,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1643,0,High-Value Explorers,0,93.48,7.83,18,7,Household,Silver
+C1644,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1645,3,Mid-Value Multi-Category,0,79.42,12.0,4,4,Frozen,Bronze
+C1646,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1647,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1648,3,Mid-Value Multi-Category,0,196.04,11.5,7,4,Frozen,Gold
+C1649,2,Budget Beverages Specialists,0,104.9,8.0,4,2,Beverages,Platinum
+C1650,4,Budget Pantry Specialists,0,62.96,7.0,4,3,Produce,Gold
+C1651,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1652,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1653,3,Mid-Value Multi-Category,0,55.46,12.0,4,3,Frozen,Bronze
+C1654,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1655,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1656,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1657,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1658,0,High-Value Explorers,0,338.26,17.5,12,6,Meat,Gold
+C1659,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1660,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1661,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1662,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1663,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1664,0,High-Value Explorers,0,84.35,10.0,14,6,PersonalCare,Bronze
+C1665,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1666,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1667,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1668,2,Budget Beverages Specialists,0,19.58,10.0,3,2,Beverages,Bronze
+C1669,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1670,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1671,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1672,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1673,0,High-Value Explorers,0,156.82,10.5,6,5,Meat,Gold
+C1674,0,High-Value Explorers,0,64.26,10.0,8,5,Pantry,Bronze
+C1675,0,High-Value Explorers,0,127.42,11.0,12,6,Frozen,Gold
+C1676,2,Budget Beverages Specialists,0,35.99,4.0,2,2,Bakery,Platinum
+C1677,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1678,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1679,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1680,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1681,4,Budget Pantry Specialists,0,45.7,10.0,2,2,Produce,Gold
+C1682,5,Premium PersonalCare Shoppers,0,104.24,5.0,2,1,Household,Gold
+C1683,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1684,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1685,3,Mid-Value Multi-Category,0,95.76,15.0,5,5,Frozen,Bronze
+C1686,0,High-Value Explorers,0,90.52,10.67,13,6,Household,Bronze
+C1687,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1688,3,Mid-Value Multi-Category,0,95.11,11.0,5,4,Frozen,Silver
+C1689,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1690,0,High-Value Explorers,0,86.97,8.25,12,7,Pantry,Bronze
+C1691,2,Budget Beverages Specialists,0,76.39,7.0,3,3,Bakery,Gold
+C1692,3,Mid-Value Multi-Category,0,125.78,6.0,3,2,Frozen,Platinum
+C1693,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1694,2,Budget Beverages Specialists,0,52.49,11.0,4,4,Bakery,Gold
+C1695,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1696,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1697,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1698,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1699,0,High-Value Explorers,0,110.48,6.25,13,6,Meat,Platinum
+C1700,0,High-Value Explorers,0,177.41,13.0,5,4,Meat,Gold
+C1701,5,Premium PersonalCare Shoppers,0,302.41,11.0,5,2,Household,Platinum
+C1702,5,Premium PersonalCare Shoppers,0,153.3,6.0,3,3,PersonalCare,Platinum
+C1703,4,Budget Pantry Specialists,0,52.28,8.33,9,7,Pantry,Bronze
+C1704,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1705,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1706,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1707,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1708,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1709,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1710,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1711,4,Budget Pantry Specialists,0,55.6,8.0,2,1,Pantry,Gold
+C1712,5,Premium PersonalCare Shoppers,0,134.0,11.0,5,2,Household,Bronze
+C1713,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1714,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1715,3,Mid-Value Multi-Category,0,47.78,7.0,5,3,Beverages,Bronze
+C1716,0,High-Value Explorers,0,76.63,7.5,10,5,Beverages,Gold
+C1717,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1718,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1719,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1720,2,Budget Beverages Specialists,0,166.5,20.0,6,4,Dairy,Gold
+C1721,3,Mid-Value Multi-Category,0,44.74,6.0,3,2,Frozen,Bronze
+C1722,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1723,0,High-Value Explorers,0,109.39,11.5,8,5,Beverages,Gold
+C1724,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1725,2,Budget Beverages Specialists,0,59.06,7.0,3,2,Beverages,Silver
+C1726,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1727,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1728,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1729,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1730,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1731,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1732,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1733,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1734,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1735,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1736,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1737,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1738,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1739,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1740,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1741,5,Premium PersonalCare Shoppers,0,78.91,5.75,9,4,PersonalCare,Bronze
+C1742,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1743,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1744,3,Mid-Value Multi-Category,0,132.15,9.0,3,3,Beverages,Platinum
+C1745,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1746,3,Mid-Value Multi-Category,0,52.56,9.0,6,3,Snacks,Silver
+C1747,2,Budget Beverages Specialists,0,59.42,5.0,8,4,Meat,Gold
+C1748,3,Mid-Value Multi-Category,0,83.99,10.0,11,5,Frozen,Silver
+C1749,4,Budget Pantry Specialists,0,87.08,10.0,4,2,Pantry,Silver
+C1750,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1751,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1752,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1753,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1754,2,Budget Beverages Specialists,0,15.7,4.0,2,1,Bakery,Gold
+C1755,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1756,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1757,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1758,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1759,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1760,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1761,0,High-Value Explorers,0,77.1,7.33,9,4,Meat,Bronze
+C1762,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1763,0,High-Value Explorers,0,50.86,2.0,1,1,Meat,Bronze
+C1764,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1765,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1766,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1767,5,Premium PersonalCare Shoppers,0,139.08,9.0,4,3,PersonalCare,Platinum
+C1768,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1769,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1770,5,Premium PersonalCare Shoppers,0,29.54,2.0,2,1,Household,Gold
+C1771,3,Mid-Value Multi-Category,0,75.69,11.0,8,4,Frozen,Silver
+C1772,3,Mid-Value Multi-Category,0,121.84,14.0,6,3,Frozen,Gold
+C1773,2,Budget Beverages Specialists,0,88.36,8.0,2,2,Beverages,Silver
+C1774,2,Budget Beverages Specialists,0,104.21,11.5,8,5,Bakery,Gold
+C1775,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1776,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1777,0,High-Value Explorers,0,244.74,14.67,14,8,Meat,Gold
+C1778,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1779,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1780,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1781,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1782,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1783,0,High-Value Explorers,0,30.93,2.67,6,4,Meat,Bronze
+C1784,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1785,5,Premium PersonalCare Shoppers,0,70.5,6.0,2,2,Household,Bronze
+C1786,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1787,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1788,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1789,0,High-Value Explorers,0,115.74,11.0,6,4,Meat,Gold
+C1790,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1791,5,Premium PersonalCare Shoppers,0,213.18,13.0,4,3,Household,Gold
+C1792,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1793,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1794,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1795,0,High-Value Explorers,0,117.74,10.25,15,6,Beverages,Platinum
+C1796,3,Mid-Value Multi-Category,0,73.28,11.0,7,4,Frozen,Bronze
+C1797,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1798,5,Premium PersonalCare Shoppers,0,140.28,13.0,21,6,Household,Bronze
+C1799,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1800,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1801,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1802,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1803,3,Mid-Value Multi-Category,0,67.39,8.25,13,6,Household,Bronze
+C1804,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1805,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1806,2,Budget Beverages Specialists,0,101.81,13.5,10,5,Beverages,Silver
+C1807,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1808,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1809,0,High-Value Explorers,0,105.74,9.25,14,7,Meat,Silver
+C1810,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1811,5,Premium PersonalCare Shoppers,0,13.32,4.0,1,1,Household,Bronze
+C1812,2,Budget Beverages Specialists,0,47.78,9.0,3,2,Dairy,Silver
+C1813,3,Mid-Value Multi-Category,0,82.18,6.0,3,2,Frozen,Gold
+C1814,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1815,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1816,5,Premium PersonalCare Shoppers,0,102.87,11.0,9,4,Household,Silver
+C1817,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1818,5,Premium PersonalCare Shoppers,0,104.5,8.0,5,4,Dairy,Silver
+C1819,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1820,0,High-Value Explorers,0,119.42,13.33,13,5,Meat,Silver
+C1821,0,High-Value Explorers,0,241.96,11.0,20,6,Meat,Platinum
+C1822,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1823,0,High-Value Explorers,0,109.34,10.0,18,8,PersonalCare,Silver
+C1824,5,Premium PersonalCare Shoppers,0,116.55,6.0,9,5,Household,Silver
+C1825,2,Budget Beverages Specialists,0,33.6,3.0,3,3,Frozen,Gold
+C1826,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1827,3,Mid-Value Multi-Category,0,128.42,18.0,6,4,Pantry,Silver
+C1828,0,High-Value Explorers,0,67.66,5.0,2,2,Meat,Silver
+C1829,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1830,2,Budget Beverages Specialists,0,91.23,15.0,4,2,Beverages,Silver
+C1831,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1832,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1833,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1834,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1835,3,Mid-Value Multi-Category,0,89.57,11.0,8,4,Frozen,Bronze
+C1836,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1837,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1838,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1839,5,Premium PersonalCare Shoppers,0,320.43,11.0,4,2,Household,Gold
+C1840,0,High-Value Explorers,0,198.95,10.0,3,3,Meat,Gold
+C1841,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1842,2,Budget Beverages Specialists,0,40.13,13.0,4,2,Bakery,Silver
+C1843,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1844,5,Premium PersonalCare Shoppers,0,270.51,8.0,5,3,PersonalCare,Platinum
+C1845,3,Mid-Value Multi-Category,0,38.42,3.5,5,4,Frozen,Bronze
+C1846,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1847,3,Mid-Value Multi-Category,0,66.74,5.0,3,1,Frozen,Bronze
+C1848,5,Premium PersonalCare Shoppers,0,80.54,6.0,3,3,Household,Silver
+C1849,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1850,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1851,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1852,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1853,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1854,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1855,5,Premium PersonalCare Shoppers,0,169.31,12.0,10,6,Household,Gold
+C1856,2,Budget Beverages Specialists,0,99.3,9.5,7,4,Dairy,Platinum
+C1857,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1858,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1859,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1860,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1861,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1862,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1863,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1864,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1865,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1866,5,Premium PersonalCare Shoppers,0,181.17,9.75,15,7,Household,Gold
+C1867,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1868,4,Budget Pantry Specialists,0,1.36,1.0,1,1,Produce,Bronze
+C1869,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1870,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1871,4,Budget Pantry Specialists,0,2.56,2.0,1,1,Pantry,Bronze
+C1872,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1873,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1874,2,Budget Beverages Specialists,0,116.22,8.5,7,4,Beverages,Platinum
+C1875,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1876,0,High-Value Explorers,0,216.8,9.0,5,5,Meat,Gold
+C1877,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1878,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1879,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1880,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1881,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1882,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1883,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1884,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1885,5,Premium PersonalCare Shoppers,0,67.28,6.25,9,6,Household,Bronze
+C1886,0,High-Value Explorers,0,182.38,13.5,11,5,Meat,Bronze
+C1887,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1888,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1889,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1890,0,High-Value Explorers,0,278.74,14.0,5,4,Meat,Silver
+C1891,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1892,2,Budget Beverages Specialists,0,163.02,14.5,9,5,Beverages,Gold
+C1893,3,Mid-Value Multi-Category,0,142.55,17.0,5,3,Frozen,Silver
+C1894,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1895,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1896,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1897,0,High-Value Explorers,0,100.35,11.0,4,3,Meat,Silver
+C1898,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1899,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1900,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1901,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1902,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1903,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1904,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1905,4,Budget Pantry Specialists,0,31.08,3.5,3,2,Pantry,Silver
+C1906,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1907,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1908,5,Premium PersonalCare Shoppers,0,68.74,8.33,12,8,PersonalCare,Bronze
+C1909,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1910,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1911,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1912,0,High-Value Explorers,0,50.5,10.5,8,6,Meat,Bronze
+C1913,5,Premium PersonalCare Shoppers,0,219.66,7.0,6,4,Household,Platinum
+C1914,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1915,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1916,5,Premium PersonalCare Shoppers,0,96.01,11.67,13,6,Household,Bronze
+C1917,3,Mid-Value Multi-Category,0,79.92,11.5,8,5,Frozen,Silver
+C1918,5,Premium PersonalCare Shoppers,0,144.71,9.0,6,5,Household,Gold
+C1919,5,Premium PersonalCare Shoppers,0,28.76,6.0,2,2,Household,Silver
+C1920,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1921,0,High-Value Explorers,0,91.36,5.0,3,1,Meat,Silver
+C1922,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1923,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1924,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1925,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1926,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1927,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1928,0,High-Value Explorers,0,64.33,5.0,2,2,Meat,Gold
+C1929,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1930,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1931,2,Budget Beverages Specialists,0,23.52,3.75,8,5,Beverages,Silver
+C1932,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1933,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1934,0,High-Value Explorers,0,252.64,14.5,9,6,Pantry,Gold
+C1935,3,Mid-Value Multi-Category,0,62.84,6.0,2,2,Frozen,Gold
+C1936,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1937,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1938,3,Mid-Value Multi-Category,0,58.13,7.5,6,4,Frozen,Silver
+C1939,5,Premium PersonalCare Shoppers,0,91.33,10.5,8,4,Household,Bronze
+C1940,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1941,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1942,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1943,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1944,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1945,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1946,0,High-Value Explorers,0,171.1,9.0,7,3,Meat,Platinum
+C1947,5,Premium PersonalCare Shoppers,0,73.56,11.0,9,5,Household,Bronze
+C1948,0,High-Value Explorers,0,137.13,9.0,8,6,Pantry,Platinum
+C1949,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1950,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1951,5,Premium PersonalCare Shoppers,0,149.29,7.5,5,3,PersonalCare,Platinum
+C1952,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1953,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1954,2,Budget Beverages Specialists,0,137.34,12.0,5,2,Beverages,Platinum
+C1955,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1956,0,High-Value Explorers,0,223.44,15.0,11,6,Pantry,Platinum
+C1957,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1958,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1959,0,High-Value Explorers,0,92.52,7.6,16,8,Frozen,Gold
+C1960,4,Budget Pantry Specialists,0,24.13,4.0,3,2,Produce,Silver
+C1961,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1962,3,Mid-Value Multi-Category,0,26.78,7.0,3,2,Frozen,Silver
+C1963,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1964,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1965,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1966,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1967,5,Premium PersonalCare Shoppers,0,135.77,6.83,15,9,PersonalCare,Gold
+C1968,3,Mid-Value Multi-Category,0,46.09,6.0,3,2,Snacks,Gold
+C1969,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1970,0,High-Value Explorers,0,86.85,7.0,3,3,Meat,Silver
+C1971,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1972,3,Mid-Value Multi-Category,0,84.84,5.0,7,6,Frozen,Platinum
+C1973,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1974,0,High-Value Explorers,0,69.49,7.2,12,8,Meat,Bronze
+C1975,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1976,3,Mid-Value Multi-Category,0,77.59,7.0,3,2,Frozen,Bronze
+C1977,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1978,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Platinum
+C1979,0,High-Value Explorers,0,151.31,9.8,18,9,PersonalCare,Gold
+C1980,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1981,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C1982,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1983,2,Budget Beverages Specialists,0,136.83,12.0,3,2,Beverages,Gold
+C1984,3,Mid-Value Multi-Category,0,69.65,15.0,5,3,Beverages,Bronze
+C1985,5,Premium PersonalCare Shoppers,0,78.12,7.0,2,1,Household,Silver
+C1986,3,Mid-Value Multi-Category,0,100.41,8.0,4,2,Snacks,Platinum
+C1987,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1988,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1989,3,Mid-Value Multi-Category,0,126.82,9.0,6,4,Frozen,Platinum
+C1990,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1991,0,High-Value Explorers,0,59.03,8.75,16,7,Pantry,Bronze
+C1992,5,Premium PersonalCare Shoppers,0,90.21,3.0,1,1,Household,Silver
+C1993,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1994,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1995,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver
+C1996,0,High-Value Explorers,0,80.42,8.33,10,4,Meat,Gold
+C1997,5,Premium PersonalCare Shoppers,0,49.4,5.67,8,5,Household,Bronze
+C1998,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Bronze
+C1999,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Gold
+C2000,1,Dormant / No-Purchase,1,0.0,0.0,0,0,No_Purchase,Silver

@@ -1,0 +1,7 @@
+cluster_id,segment_label,customer_count,customer_share_pct,non_purchaser_pct,avg_order_value_mean,avg_basket_size_mean,n_distinct_products_mean,n_distinct_categories_mean,category_hhi_mean,category_entropy_mean,tenure_days_mean,age_mean,top_membership_tier,top_dominant_category
+5,Premium PersonalCare Shoppers,217,10.85,0.0,143.68,8.59,7.23,3.9,0.49,0.41,395.4,36.92,Bronze,PersonalCare
+0,High-Value Explorers,199,9.95,0.0,128.4,9.24,9.08,5.05,0.39,0.53,408.23,37.17,Silver,Meat
+3,Mid-Value Multi-Category,131,6.55,0.0,83.83,8.86,5.35,3.27,0.48,0.4,372.61,35.26,Bronze,Frozen
+2,Budget Beverages Specialists,147,7.35,0.0,66.49,8.61,4.7,2.9,0.51,0.36,366.48,34.85,Bronze,Beverages
+4,Budget Pantry Specialists,54,2.7,0.0,57.59,7.36,3.83,2.61,0.6,0.29,371.44,35.13,Bronze,Pantry
+1,Dormant / No-Purchase,1252,62.6,100.0,0.0,0.0,0.0,0.0,0.0,0.0,353.41,33.99,Bronze,No_Purchase

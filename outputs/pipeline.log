@@ -1,0 +1,43 @@
+2026-12-24 16:21:14 | INFO    | main | ========================================================================
+2026-12-24 16:21:14 | INFO    | main | GROCERY RETAIL ANALYTICS CAPSTONE PIPELINE STARTED (seed=42)
+2026-12-24 16:21:14 | INFO    | main | Data dir   : P:\Project\Data
+2026-12-24 16:21:14 | INFO    | main | Models dir : P:\Project\models
+2026-12-24 16:21:14 | INFO    | main | Outputs dir: P:\Project\outputs
+2026-12-24 16:21:14 | INFO    | main | Log file   : P:\Project\outputs\pipeline.log
+2026-12-24 16:21:14 | INFO    | main | ========================================================================
+2026-12-24 16:21:14 | INFO    | main | [1/6] Running Section 1: Data Engineering & Ingestion...
+2026-12-24 16:21:14 | INFO    | data_engineering | Loading raw datasets from P:\Project\Data
+2026-12-24 16:21:14 | INFO    | data_engineering | Loaded customers=2000, products=600, transactions=5000, churn_labels=2000 (from chrun_label.csv)
+2026-12-24 16:21:14 | INFO    | data_engineering | Validation complete. Clean shapes: customers=(2000, 6), products=(600, 4), transactions=(5000, 6), churn=(2000, 2)
+2026-12-24 16:21:14 | INFO    | data_engineering | Enriched 5000 transactions | Revenue=$153500.79 | Profit=$53992.88 | Margin=35.2% | Loss-leader lines=344 | Period=2025-01-01 to 2025-12-31
+2026-12-24 16:21:15 | INFO    | data_engineering | Saved Q2 EDA distributions figure to P:\Project\outputs\images\02b_eda_distributions_and_outliers.png
+2026-12-24 16:21:15 | INFO    | main | [2/6] Running Section 2: Feature Engineering...
+2026-12-24 16:21:16 | INFO    | feature_engineering | Built customer feature table: 2000 rows x 24 cols | Non-purchasers=1252 (62.6%) | ref_date=2025-12-31
+2026-12-24 16:21:16 | INFO    | main | [3/6] Running Section 3: Customer Segmentation...
+2026-12-24 16:21:16 | INFO    | segmentation | KMeans k= 2 | silhouette=0.4652 | inertia=27407.2 | DB=1.288
+2026-12-24 16:21:16 | INFO    | segmentation | KMeans k= 3 | silhouette=0.4839 | inertia=24703.5 | DB=2.136
+2026-12-24 16:21:16 | INFO    | segmentation | KMeans k= 4 | silhouette=0.4911 | inertia=22493.1 | DB=1.957
+2026-12-24 16:21:16 | INFO    | segmentation | KMeans k= 5 | silhouette=0.5034 | inertia=20786.4 | DB=1.780
+2026-12-24 16:21:16 | INFO    | segmentation | KMeans k= 6 | silhouette=0.5081 | inertia=19340.1 | DB=1.678
+2026-12-24 16:21:16 | INFO    | segmentation | KMeans k= 7 | silhouette=0.2451 | inertia=18225.3 | DB=1.682
+2026-12-24 16:21:16 | INFO    | segmentation | KMeans k= 8 | silhouette=0.2507 | inertia=17114.2 | DB=1.565
+2026-12-24 16:21:17 | INFO    | segmentation | KMeans k= 9 | silhouette=0.2503 | inertia=16053.9 | DB=1.564
+2026-12-24 16:21:17 | INFO    | segmentation | KMeans k=10 | silhouette=0.2535 | inertia=15144.1 | DB=1.537
+2026-12-24 16:21:17 | INFO    | segmentation | Selected optimal k=6 (silhouette=0.5081)
+2026-12-24 16:21:18 | INFO    | segmentation | Active-only diagnostic (existing 5 active clusters inside full k=6): silhouette=0.1729 | CH=94.79 | DB=1.8065 (vs full 2000 silhouette)
+2026-12-24 16:21:19 | INFO    | segmentation | Segmentation complete: k=6 segments saved to P:\Project\outputs\csv
+2026-12-24 16:21:19 | INFO    | main | [4/6] Running Section 4: Churn Prediction...
+2026-12-24 16:21:19 | INFO    | churn_prediction | Churn split: train=1600 (pos=48.7%), test=400 (pos=48.8%)
+2026-12-24 16:21:33 | INFO    | churn_prediction | Selected best churn model: Logistic Regression | CV ROC-AUC=0.8285 | Test ROC-AUC=0.8260 (95% CI: 0.7841–0.8662)
+2026-12-24 16:21:35 | INFO    | churn_prediction | Operational churn ranking refit on full eligible base (n=2000); actual_churned excluded from churn_risk_ranking.csv
+2026-12-24 16:21:35 | INFO    | main | [5/6] Running Section 5: Next-Month Spend Forecast...
+2026-12-24 16:21:35 | INFO    | feature_engineering | Built customer feature table: 2000 rows x 24 cols | Non-purchasers=1318 (65.9%) | ref_date=2025-11-30
+2026-12-24 16:21:35 | INFO    | spend_forecast | Leakage-safe forecast frame: 2000 customers | pre_tx=4366 (max=2025-11-30) | target_tx=634 (min=2025-12-01, month=2025-12) | buyers_in_target=182 | total_target_rev=$19752.67
+2026-12-24 16:21:39 | INFO    | spend_forecast | Selected best forecast model: RidgeCV (Direct, L2-Tuned) | Test MAE=$18.33 | RMSE=$50.22 | R2=0.0238
+2026-12-24 16:21:40 | INFO    | main | [6/6] Running Section 6: Market Basket Analysis...
+2026-12-24 16:21:40 | INFO    | market_basket | Built basket matrices: category=(1442, 10), product=(1442, 600)
+2026-12-24 16:21:43 | INFO    | market_basket | Market basket mining complete: category_rules=38, product_rules=28
+2026-12-24 16:21:43 | INFO    | main | ========================================================================
+2026-12-24 16:21:43 | INFO    | main | PIPELINE COMPLETED SUCCESSFULLY IN 29.67 SECONDS
+2026-12-24 16:21:43 | INFO    | main | Summary JSON : P:\Project\outputs\pipeline_summary.json
+2026-12-24 16:21:43 | INFO    | main | ========================================================================

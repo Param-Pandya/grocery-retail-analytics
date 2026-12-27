@@ -1,0 +1,3 @@
+scenario,transactions,invoices,active_buyers,non_purchasers,non_purchaser_pct,total_revenue_usd,total_profit_usd,gross_margin_pct,negative_profit_lines,active_buyer_churn_rate_pct,dec_2025_rows,dec_2025_buyers,dec_2025_revenue_usd
+"Retained (All 5,000 tx — Provisional Primary)",5000,1442,748,1252,62.6,153500.79,53992.88,35.17,344,9.89,634,182,19752.67
+"Excluded (4,860 tx — Post-Signup Sensitivity)",4860,1400,732,1268,63.4,148589.93,51915.97,34.94,337,9.7,615,175,19102.93

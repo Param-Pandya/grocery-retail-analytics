@@ -1,0 +1,111 @@
+{
+  "random_seed": 42,
+  "total_runtime_sec": 29.67,
+  "stage_runtimes_sec": {
+    "1_data_engineering_sec": 1.79,
+    "2_feature_engineering_sec": 0.05,
+    "3_segmentation_sec": 3.58,
+    "4_churn_prediction_sec": 15.53,
+    "5_spend_forecast_sec": 5.25,
+    "6_market_basket_sec": 3.46
+  },
+  "data": {
+    "churn_source_file": "chrun_label.csv",
+    "customers": 2000,
+    "products": 600,
+    "transactions": 5000,
+    "invoices": 1442,
+    "total_revenue_usd": 153500.79,
+    "total_profit_usd": 53992.88,
+    "non_purchasers": 1252,
+    "date_min": "2025-01-01",
+    "date_max": "2025-12-31"
+  },
+  "segmentation": {
+    "best_k": 6,
+    "best_silhouette_score": 0.5081,
+    "active_only_silhouette_selected_k": 0.1729,
+    "active_only_ch_selected_k": 94.79,
+    "active_only_db_selected_k": 1.8065,
+    "active_core_best_k": 2,
+    "active_core_best_silhouette": 0.2556,
+    "segments": [
+      {
+        "segment_label": "Premium PersonalCare Shoppers",
+        "customer_count": 217,
+        "customer_share_pct": 10.85
+      },
+      {
+        "segment_label": "High-Value Explorers",
+        "customer_count": 199,
+        "customer_share_pct": 9.95
+      },
+      {
+        "segment_label": "Mid-Value Multi-Category",
+        "customer_count": 131,
+        "customer_share_pct": 6.55
+      },
+      {
+        "segment_label": "Budget Beverages Specialists",
+        "customer_count": 147,
+        "customer_share_pct": 7.35
+      },
+      {
+        "segment_label": "Budget Pantry Specialists",
+        "customer_count": 54,
+        "customer_share_pct": 2.7
+      },
+      {
+        "segment_label": "Dormant / No-Purchase",
+        "customer_count": 1252,
+        "customer_share_pct": 62.6
+      }
+    ]
+  },
+  "churn_prediction": {
+    "best_model": "Logistic Regression",
+    "test_roc_auc": 0.826,
+    "roc_auc_95_ci": [
+      0.7841,
+      0.8662
+    ],
+    "operational_model_refit_n": 2000,
+    "operational_ranking_exposes_actual_churned": false,
+    "top_3_drivers": [
+      "avg_order_value",
+      "membership_tier",
+      "n_distinct_products"
+    ],
+    "risk_tier_counts": {
+      "High": 884,
+      "Low": 701,
+      "Medium": 415
+    },
+    "high_risk_non_purchasers": 877,
+    "high_risk_active_buyers": 7
+  },
+  "spend_forecast": {
+    "cutoff_date": "2025-12-01",
+    "target_month": "2025-12",
+    "best_model": "RidgeCV (Direct, L2-Tuned)",
+    "test_mae_usd": 18.33,
+    "test_rmse_usd": 50.22,
+    "test_r2": 0.0238,
+    "actual_target_total_usd": 19752.67,
+    "predicted_all_customers_total_usd": 19227.08
+  },
+  "market_basket": {
+    "n_invoices": 1442,
+    "category_rules_found": 38,
+    "product_rules_found": 28,
+    "top_category_rule": "Meat + Pantry  \u2192  Produce",
+    "top_product_rule": "P0375:Choice Wipes  \u2192  P0168:Choice Wipes"
+  },
+  "artifacts": {
+    "summary_json": "P:\\Project\\outputs\\pipeline_summary.json",
+    "log_file": "P:\\Project\\outputs\\pipeline.log",
+    "models_dir": "P:\\Project\\models",
+    "csv_dir": "P:\\Project\\outputs\\csv",
+    "images_dir": "P:\\Project\\outputs\\images"
+  }
+}

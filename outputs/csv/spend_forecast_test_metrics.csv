@@ -1,0 +1,11 @@
+model,test_mae,test_rmse,test_r2
+Two-Stage Hurdle (LR + Ridge Smear),17.58,50.18,0.0255
+"RidgeCV (Direct, L2-Tuned)",18.33,50.22,0.0238
+"Tweedie GLM (p=1.5, Compound Poisson-Gamma)",17.7,50.46,0.0145
+Ridge (log1p + Smearing),17.2,50.6,0.0089
+Baseline (Dummy Mean),18.94,50.85,-0.0008
+Random Forest (log1p + Smearing),14.06,51.13,-0.0117
+Gradient Boosting (log1p + Smearing),14.51,51.2,-0.0145
+"Ridge (log1p, raw expm1)",11.44,51.83,-0.0399
+Diagnostic Benchmark (Always Zero),11.04,52.02,-0.0472
+Diagnostic Benchmark (Hist Avg pre/11),15.59,52.77,-0.0779
