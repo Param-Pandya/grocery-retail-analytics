@@ -1,5 +1,5 @@
 # Grocery Retail Analytics — Capstone Project
-
+  
 End-to-end, reproducible Python analytics pipeline answering four core retail business questions across full-year 2025 transaction data (2,000 customers, 600 products, 5,000 transaction line items, 1,442 invoices):
 
 | # | Business Question | Approach |
